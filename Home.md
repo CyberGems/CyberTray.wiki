@@ -4,6 +4,7 @@
 
 Here you can learn about the functions and detailed usage of CyberTray.
 
+
 ---
 
 ## Key Features at a Glance

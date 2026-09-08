@@ -16,6 +16,15 @@
 3. Follow the setup wizard
 4. CyberTray launches automatically after installation
 
+### Windows SmartScreen
+
+Windows may show a SmartScreen warning the first time you run the CyberTray installer — this is expected until Windows builds enough reputation for the file.
+
+To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
 ---
 
 ## Keyboard Shortcuts

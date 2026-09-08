@@ -16,6 +16,12 @@ CyberTray is a system tray application launcher for Windows. It provides an anim
 
 ---
 
+### Windows shows a SmartScreen warning on install
+
+Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-&-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+
+---
+
 ### How does the Cyber-Vault work?
 
 The Cyber-Vault is a PIN-protected folder for storing sensitive files. Enable PIN protection in Settings → Vault, set an auto-lock timeout, and use the "Desktop Sweep" feature to move all desktop files into the vault.

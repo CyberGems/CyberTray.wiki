@@ -18,7 +18,7 @@ CyberTray is a system tray application launcher for Windows. It provides an anim
 
 ### Windows shows a SmartScreen warning on install
 
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-&-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ---
 

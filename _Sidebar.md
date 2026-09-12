@@ -11,7 +11,7 @@
 - [Sound System](Sound-System)
 - [Settings](Settings)
 - [Data Management](Data-Management)
-- [Installation & Setup](Installation-&-Setup)
+- [Installation & Setup](Installation-and-Setup)
 - [FAQ](FAQ)
 
 ---

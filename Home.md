@@ -46,7 +46,7 @@ Here you can learn about the functions and detailed usage of CyberTray.
 ### Configuration
 - [Settings](Settings) — All configurable options
 - [Data Management](Data-Management) — Backup, restore, auto-updates
-- [Installation & Setup](Installation-&-Setup) — Install, prerequisites, build
+- [Installation & Setup](Installation-and-Setup) — Install, prerequisites, build
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions

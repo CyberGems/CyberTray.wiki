@@ -31,4 +31,4 @@ Store vault files in any location on your system, including external drives or c
 
 - The vault uses PIN-based access control
 - Auto-lock ensures the vault re-locks after the configured timeout
-- Desktop Sweep moves (not copies) files — originals are removed from the desktop
+- Desktop Sweep moves (not copies) files, originals are removed from the desktop

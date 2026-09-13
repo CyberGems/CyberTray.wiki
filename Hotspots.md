@@ -1,6 +1,6 @@
 # Hotspots
 
-**Hotspots** let you trigger CyberTray by dwelling your cursor in any screen corner — no clicking required.
+**Hotspots** let you trigger CyberTray by dwelling your cursor in any screen corner; no clicking required.
 
 ---
 
@@ -21,4 +21,4 @@ CyberTray automatically hides when a UAC prompt appears (secure desktop). This p
 
 - Set a longer delay if you find CyberTray triggering accidentally
 - Combine with auto-hide for a completely hands-free experience
-- Works alongside the global hotkey — use whichever feels more natural
+- Works alongside the global hotkey; use whichever feels more natural

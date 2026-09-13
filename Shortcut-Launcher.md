@@ -1,6 +1,6 @@
 # Shortcut Launcher
 
-The **Shortcut Launcher** is the core of CyberTray — an animated shelf that slides out from your screen edge, giving you instant access to organized applications, files, and URLs.
+The **Shortcut Launcher** is the core of CyberTray, an animated shelf that slides out from your screen edge, giving you instant access to organized applications, files, and URLs.
 
 ---
 

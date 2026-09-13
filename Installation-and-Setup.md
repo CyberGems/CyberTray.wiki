@@ -18,7 +18,7 @@
 
 ### Windows SmartScreen
 
-Windows may show a SmartScreen warning the first time you run the CyberTray installer — this is expected until Windows builds enough reputation for the file.
+Windows may show a SmartScreen warning the first time you run the CyberTray installer; this is expected until Windows builds enough reputation for the file.
 
 To continue:
 

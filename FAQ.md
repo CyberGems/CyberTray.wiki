@@ -18,7 +18,7 @@ CyberTray is a system tray application launcher for Windows. It provides an anim
 
 ### Windows shows a SmartScreen warning on install
 
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ---
 
@@ -48,4 +48,4 @@ Go to **Settings → Appearance** and select from 5 neon themes. You can also cu
 
 ### Is CyberTray free?
 
-Yes. CyberTray is completely free and open source — no ads, no tracking, and no data collection.
+Yes. CyberTray is completely free and open source: no ads, no tracking, and no data collection.

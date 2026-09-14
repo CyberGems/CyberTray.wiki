@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" width="128" height="128" alt="CyberTray" />
+</p>
+
 # Welcome to the CyberTray Wiki!
 
 **CyberTray** is a system tray shortcut launcher and dock for Windows. It provides a sleek, animated shelf that slides out from the top or bottom of the screen, allowing you to organize, search, and launch applications, files, and URLs, all wrapped in a stunning neon glassmorphic interface.

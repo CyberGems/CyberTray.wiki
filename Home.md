@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberTray Wiki!</h1>
 
-**CyberTray** is a system tray shortcut launcher and dock for Windows. It provides a sleek, animated shelf that slides out from the top or bottom of the screen, allowing you to organize, search, and launch applications, files, and URLs, all wrapped in a stunning neon glassmorphic interface.
+**CyberTray** is a high-performance system tray launcher and dock for Windows with hotspots, system monitoring, process manager, and a PIN-protected file vault. It provides an instant-access launchpad to organize, search, and launch applications, files, and URLs, all wrapped in a stunning neon glassmorphic interface.
 
 Here you can learn about the functions and detailed usage of CyberTray.
 
@@ -15,7 +15,7 @@ Here you can learn about the functions and detailed usage of CyberTray.
 
 | Feature | Description |
 |---|---|
-| **Launcher** | Animated shelf with search, categories, drag-and-drop import |
+| **Launcher** | Shortcut shelf with search, categories, drag-and-drop import |
 | **Hotspots** | Trigger by dwelling cursor in any screen corner |
 | **Telemetry** | Real-time RAM, CPU, disk, and VRAM monitoring |
 | **Process Matrix** | View and kill running processes |
@@ -37,15 +37,15 @@ Here you can learn about the functions and detailed usage of CyberTray.
 ## Document Index
 
 ### Core Features
-- [Shortcut Launcher](Shortcut-Launcher) — Register, organize, search, and launch apps/files/URLs
-- [Hotspots](Hotspots) — Screen corner activation with configurable delay
-- [Neural Telemetry](Neural-Telemetry) — Real-time system monitoring (RAM, CPU, disk, VRAM)
-- [Process Matrix](Process-Matrix) — View and kill running processes
-- [Cyber-Vault](Cyber-Vault) — PIN-protected secure file storage
+- [Shortcut Launcher](Shortcut-Launcher): Register, organize, search, and launch apps/files/URLs
+- [Hotspots](Hotspots): Screen corner activation with configurable delay
+- [Neural Telemetry](Neural-Telemetry): Real-time system monitoring (RAM, CPU, disk, VRAM)
+- [Process Matrix](Process-Matrix): View and kill running processes
+- [Cyber-Vault](Cyber-Vault): PIN-protected secure file storage
 
 ### Customization
-- [Appearance](Appearance) — Themes, backgrounds, blur, opacity, icon size
-- [Sound System](Sound-System) — Launch sounds, custom audio, folder feedback
+- [Appearance](Appearance): Themes, backgrounds, blur, opacity, icon size
+- [Sound System](Sound-System): Launch sounds, custom audio, folder feedback
 
 ### Configuration
 - [Settings](Settings) — All configurable options

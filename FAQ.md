@@ -4,7 +4,7 @@
 
 ### What is CyberTray?
 
-CyberTray is a system tray application launcher for Windows. It provides an animated shelf that slides out from your screen edge, giving you quick access to organized shortcuts, system monitoring, process management, and a secure file vault.
+CyberTray is a high-performance system tray launcher and dock for Windows with hotspots, system monitoring, process manager, and a PIN-protected file vault. It provides an instant-access launchpad serving as a sleek Start Menu alternative for organized shortcuts, system monitoring, and secure file storage.
 
 ---
 

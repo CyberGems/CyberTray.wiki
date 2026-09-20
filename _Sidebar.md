@@ -2,6 +2,9 @@
 
 ### [Home](Home)
 
+**Start Here**
+- [How Do You Use CyberTray?](How-Do-You-Use)
+
 - [Shortcut Launcher](Shortcut-Launcher)
 - [Hotspots](Hotspots)
 - [Neural Telemetry](Neural-Telemetry)

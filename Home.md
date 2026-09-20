@@ -9,6 +9,7 @@
 Here you can learn about the functions and detailed usage of CyberTray.
 
 
+> New here? Start with [How do you use CyberTray?](How-Do-You-Use) for simple everyday examples.
 ---
 
 ## Key Features at a Glance
@@ -35,6 +36,9 @@ Here you can learn about the functions and detailed usage of CyberTray.
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberTray?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Shortcut Launcher](Shortcut-Launcher): Register, organize, search, and launch apps/files/URLs

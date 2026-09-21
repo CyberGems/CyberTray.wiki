@@ -31,7 +31,7 @@ To continue:
 
 | Key | Action | Scope |
 |---|---|---|
-| `Alt+T` (default) | Toggle CyberTray shelf | Global |
+| `Alt+Shift+T` (default) | Toggle CyberTray shelf | Global |
 | `Escape` | Exit selection mode | Application |
 | `Ctrl+A` | Select all shortcuts | Selection mode |
 

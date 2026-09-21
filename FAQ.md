@@ -11,7 +11,7 @@ CyberTray is a high-performance system tray launcher and dock for Windows with h
 ### How do I show/hide CyberTray?
 
 - Click the **system tray icon**
-- Use the **global hotkey** (`Alt+T` by default)
+- Use the **global hotkey** (`Alt+Shift+T` by default)
 - Configure **hot corners** to trigger by dwelling your cursor in a screen corner
 
 ---

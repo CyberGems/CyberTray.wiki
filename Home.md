@@ -30,7 +30,7 @@ Here you can learn about the functions and detailed usage of CyberTray.
 
 1. Download the [latest release](https://github.com/CyberGems/CyberTray/releases/latest)
 2. Run the installer
-3. Use the system tray icon or global hotkey (`Alt+T`) to open the shelf
+3. Use the system tray icon or global hotkey (`Alt+Shift+T`) to open the shelf
 4. Drag and drop `.exe` or `.lnk` files to add shortcuts
 
 ---

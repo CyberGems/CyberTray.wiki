@@ -10,7 +10,7 @@ Pick the situation that sounds like you, follow two or three steps, and you are 
 
 Your desktop is full of icons and the Start menu feels slow.
 
-1. Open the shelf with the tray icon or `Alt+T`.
+1. Open the shelf with the tray icon or `Alt+Shift+T`.
 2. Drag your `.exe` or `.lnk` files straight into it once.
 3. From now on, type to filter and single click to launch.
 

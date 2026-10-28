@@ -14,6 +14,30 @@ Use the **Add Shortcut** button to browse for an application or enter a URL manu
 
 ---
 
+## Windows Import & Sync
+
+CyberTray can read the shortcuts Windows already has and bring them into the shelf:
+
+- **Sources**: Desktop, Start menu, any custom folder, and Microsoft Store apps.
+- **Review before importing**: pick the source, the destination folder, and which items to keep. Nothing enters the library until you confirm.
+- **Later syncs are additive**: new items are added and changed targets are updated, while your folders, names, icons, hotkeys, favorites and usage stats stay exactly as you left them.
+- **Nothing is deleted for you**: shortcuts that disappear from disk are reported, never removed automatically.
+- **Undo**: the last import can be reverted in one click.
+
+---
+
+## New-Item Watcher
+
+The watcher offers to add shortcuts as they appear, without you opening the shelf:
+
+- Watches the **Desktop**, the **Start menu** and **Microsoft Store apps** (each with its own toggle).
+- The notice appears bottom-right on the monitor where your cursor is and never steals focus.
+- **Prompt duration** controls how long it waits before closing on its own.
+- Anything you leave undecided waits in the **notification center** (the bell at the top right), where you can add, dismiss, or clear everything at once.
+- It is **off by default**. Enable it in Settings, General tab.
+
+---
+
 ## Organizing Shortcuts
 
 ### Categories & Folders
@@ -36,6 +60,10 @@ Mark frequently used shortcuts as **favorites** for quick access at the top of t
 - **Single click** — Launch a shortcut
 - **Group Launch** — Launch all shortcuts in a category at once
 - **Real-Time Search** — Type to filter shortcuts instantly
+- **Keyboard** — Arrow keys move through the grid and `Enter` launches the focused shortcut
+- **Per-shortcut hotkeys** — Give any shortcut its own global hotkey from its edit form
+- **Recent strip** — The last launched shortcuts, one click away
+- **Working directory** — Choose the folder a shortcut starts in
 
 ---
 
@@ -50,6 +78,12 @@ In selection mode you can bulk-delete shortcuts.
 
 ---
 
-## Import & Export
+## Shortcuts Without a Folder
 
-Export your entire shortcut configuration (with embedded icons) as a JSON backup file. Import restores all shortcuts, categories, and settings.
+Shortcuts that belong to no folder are listed under **All**. There is no catch-all category in the tree, and the hidden bucket that holds them never appears in the folder picker or as a drop target.
+
+---
+
+## Import & Export (configuration)
+
+Export your entire shortcut configuration (with embedded icons) as a JSON backup file. Import restores all shortcuts, categories, and settings. This is separate from **Windows Import & Sync**, which reads the shortcuts already installed on the system.

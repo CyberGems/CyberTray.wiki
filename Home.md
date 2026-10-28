@@ -17,6 +17,8 @@ Here you can learn about the functions and detailed usage of CyberTray.
 | Feature | Description |
 |---|---|
 | **Launcher** | Shortcut shelf with search, categories, drag-and-drop import |
+| **Import & Sync** | Review Windows shortcuts, then re-sync without losing your organization |
+| **Watcher** | Offers to add anything new that lands on the desktop or Start menu |
 | **Hotspots** | Trigger by dwelling cursor in any screen corner |
 | **Telemetry** | Real-time RAM, CPU, disk, and VRAM monitoring |
 | **Process Matrix** | View and kill running processes |
@@ -30,8 +32,9 @@ Here you can learn about the functions and detailed usage of CyberTray.
 
 1. Download the [latest release](https://github.com/CyberGems/CyberTray/releases/latest)
 2. Run the installer
-3. Use the system tray icon or global hotkey (`Alt+Shift+T`) to open the shelf
-4. Drag and drop `.exe` or `.lnk` files to add shortcuts
+3. Follow the first-run assistant: language, shortcuts to import, and the global hotkey (`Alt+Shift+T` by default)
+4. Use the system tray icon or the global hotkey to open the shelf
+5. Drag and drop `.exe` or `.lnk` files to add more shortcuts
 
 ---
 
@@ -53,7 +56,7 @@ Here you can learn about the functions and detailed usage of CyberTray.
 
 ### Configuration
 - [Settings](Settings) — All configurable options
-- [Data Management](Data-Management) — Backup, restore, auto-updates
+- [Data Management](Data-Management) — Backup, restore, automatic backups, updates
 - [Installation & Setup](Installation-and-Setup) — Install, prerequisites, build
 
 ### Reference

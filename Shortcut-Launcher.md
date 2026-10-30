@@ -14,6 +14,18 @@ Use the **Add Shortcut** button to browse for an application or enter a URL manu
 
 ---
 
+## Shelf Toolbar
+
+The toolbar at the top of the shelf keeps the everyday controls one click away:
+
+- **Search** filters shortcuts as you type.
+- **Icon size** slider adjusts the grid.
+- **View toggle** switches between grid and list without leaving the bar.
+- **Watcher button** turns the new-item watcher on or off (it glows green while active); the full controls stay in Settings.
+- **Import button** opens Windows Import & Sync directly.
+
+---
+
 ## Windows Import & Sync
 
 CyberTray can read the shortcuts Windows already has and bring them into the shelf:
@@ -22,7 +34,13 @@ CyberTray can read the shortcuts Windows already has and bring them into the she
 - **Review before importing**: pick the source, the destination folder, and which items to keep. Nothing enters the library until you confirm.
 - **Later syncs are additive**: new items are added and changed targets are updated, while your folders, names, icons, hotkeys, favorites and usage stats stay exactly as you left them.
 - **Nothing is deleted for you**: shortcuts that disappear from disk are reported, never removed automatically.
-- **Undo**: the last import can be reverted in one click.
+- **Undo**: the last import can be reverted in one click, either from the import panel or right from the success toast that appears after applying.
+
+### Icons and Steam games
+
+- Imported shortcuts render the **real application logo at full resolution** (up to 256 px), without the shortcut arrow. Microsoft Store apps take their logo from the app's own manifest, so tiles stay sharp at any icon size.
+- Shortcuts that genuinely have no icon draw a **vector glyph** instead of a generic Windows placeholder.
+- **Steam shortcuts resolve to the real game executable**: the subtitle shows the game's path instead of an opaque `steam://` string, and you can open the game's folder from the shortcut. Launchers kept in subfolders are found too. Games that are not installed keep the original Steam entry and still launch through Steam.
 
 ---
 
@@ -34,7 +52,8 @@ The watcher offers to add shortcuts as they appear, without you opening the shel
 - The notice appears bottom-right on the monitor where your cursor is and never steals focus.
 - **Prompt duration** controls how long it waits before closing on its own.
 - Anything you leave undecided waits in the **notification center** (the bell at the top right), where you can add, dismiss, or clear everything at once.
-- It is **off by default**. Enable it in Settings, General tab.
+- Announcements are **deduplicated by launch target**: an installer that drops the same shortcut on the Desktop and the Start menu prompts once, not twice. Different executables or arguments are still announced separately.
+- It is **off by default**. Enable it in Settings, General tab, or with the watcher button in the shelf toolbar.
 
 ---
 

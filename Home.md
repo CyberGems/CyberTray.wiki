@@ -17,7 +17,7 @@ Here you can learn about the functions and detailed usage of CyberTray.
 | Feature | Description |
 |---|---|
 | **Launcher** | Shortcut shelf with search, categories, drag-and-drop import |
-| **Import & Sync** | Review Windows shortcuts, then re-sync without losing your organization |
+| **Import & Sync** | Review Windows shortcuts (Steam games resolve to their real executable, icons at full resolution), then re-sync without losing your organization |
 | **Watcher** | Offers to add anything new that lands on the desktop or Start menu |
 | **Hotspots** | Trigger by dwelling cursor in any screen corner |
 | **Telemetry** | Real-time RAM, CPU, disk, and VRAM monitoring |

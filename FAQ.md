@@ -30,7 +30,7 @@ The Cyber-Vault is a PIN-protected folder for storing sensitive files. Enable PI
 
 ### Can I import my existing shortcuts?
 
-Yes. Drag and drop `.exe` or `.lnk` files directly into the shelf to add them. You can also organize shortcuts into categories and folders.
+Yes. Use **Windows Import & Sync** to review the shortcuts already on the system (Desktop, Start menu, custom folders and Microsoft Store apps) before adding them. Steam shortcuts resolve to the real game executable, and every icon is extracted at full resolution, so tiles show the real logo instead of a generic placeholder. You can also drag and drop `.exe` or `.lnk` files directly into the shelf.
 
 ---
 

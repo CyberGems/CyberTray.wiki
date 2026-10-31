@@ -18,11 +18,18 @@ Use the **Add Shortcut** button to browse for an application or enter a URL manu
 
 The toolbar at the top of the shelf keeps the everyday controls one click away:
 
-- **Search** filters shortcuts as you type.
 - **Icon size** slider adjusts the grid.
 - **View toggle** switches between grid and list without leaving the bar.
 - **Watcher button** turns the new-item watcher on or off (it glows green while active); the full controls stay in Settings.
 - **Import button** opens Windows Import & Sync directly.
+
+### Search and the type filter
+
+The search field sits in the content header, on the same row as the folder path it filters, and focuses with a sweeping underline. Beside it, the **type filter** narrows the grid to one kind of destination:
+
+- Programs, Microsoft Store apps, Steam games, links, scripts, and files or folders.
+- Each option reports how many shortcuts of that kind exist inside the folder and the search you have open, not in the whole library.
+- The kind is derived from the destination and never stored, so an existing library classifies itself without a migration.
 
 ---
 
@@ -41,6 +48,8 @@ CyberTray can read the shortcuts Windows already has and bring them into the she
 - Imported shortcuts render the **real application logo at full resolution** (up to 256 px), without the shortcut arrow. Microsoft Store apps take their logo from the app's own manifest, so tiles stay sharp at any icon size.
 - Shortcuts that genuinely have no icon draw a **vector glyph** instead of a generic Windows placeholder.
 - **Steam shortcuts resolve to the real game executable**: the subtitle shows the game's path instead of an opaque `steam://` string, and you can open the game's folder from the shortcut. Launchers kept in subfolders are found too. Games that are not installed keep the original Steam entry and still launch through Steam.
+- **Desktop shortcuts of Store apps resolve to the app id**: a `.lnk` that points into `C:\Program Files\WindowsApps` carries the package identity inside the file, so CyberTray reads it and stores the app id. Those entries keep working after the desktop file is deleted, and the line under the name shows a short origin label instead of the raw identifier.
+- **Refresh icon** in the shortcut's context menu drops the cached extraction and resolves again: it re-reads the package manifest of a Store app or repeats the 256 px extraction for a file. Handy after an app updates and changes its logo.
 
 ---
 

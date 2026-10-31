@@ -16,6 +16,14 @@
 3. Follow the setup wizard
 4. CyberTray launches automatically after installation
 
+### Portable edition
+
+The same release also ships `CyberTray-Portable-x.x.x.exe`, a single executable with nothing to install:
+
+- Keep it in any folder; settings, backups and the vault are stored in a `data` folder created beside it, so the whole install can move on a USB stick.
+- Auto-launch registers the portable file itself, since the running process lives in a temporary copy.
+- There is no silent update: the updater sends you to the releases page and About explains the manual path. Replace the executable and keep the `data` folder to upgrade.
+
 ### Windows SmartScreen
 
 Windows may show a SmartScreen warning the first time you run the CyberTray installer; this is expected until Windows builds enough reputation for the file.

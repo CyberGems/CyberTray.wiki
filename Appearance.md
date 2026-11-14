@@ -1,3 +1,5 @@
+**English** · [Español](Appearance-es)
+
 # Appearance
 
 CyberTray offers extensive visual customization to match your desktop aesthetic.

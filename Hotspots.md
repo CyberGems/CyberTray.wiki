@@ -1,3 +1,5 @@
+**English** · [Español](Hotspots-es)
+
 # Hotspots
 
 **Hotspots** let you trigger CyberTray by dwelling your cursor in any screen corner; no clicking required.

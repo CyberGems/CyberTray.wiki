@@ -1,3 +1,5 @@
+**English** · [Español](Neural-Telemetry-es)
+
 # Neural Telemetry
 
 **Neural Telemetry** provides real-time system monitoring directly in the CyberTray shelf footer.

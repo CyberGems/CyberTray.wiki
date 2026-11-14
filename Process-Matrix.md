@@ -1,3 +1,5 @@
+**English** · [Español](Process-Matrix-es)
+
 # Process Matrix
 
 The **Process Matrix** gives you a real-time view of all running processes, with the ability to terminate any of them directly from CyberTray.

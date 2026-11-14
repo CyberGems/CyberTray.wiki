@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation & Setup
 
 ---
@@ -86,4 +88,4 @@ The installer will be in the `release/` directory.
 | **Shelf** | Main shortcut panel | Resizable, always-on-top, slide animation |
 | **Handle** | Activator bar | Non-focusable, mouse-pass-through, auto-hide |
 
-Communication uses Electron IPC via `contextBridge`. Hotspot polling runs at 200ms intervals.
+Communication uses Electron IPC via `contextBridge`. Hotspot polling runs at 100ms intervals.

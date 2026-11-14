@@ -1,3 +1,5 @@
+**English** · [Español](Settings-es)
+
 # Settings
 
 Access all CyberTray configuration through the **Settings Panel**.

@@ -1,3 +1,5 @@
+**English** · [Español](Sound-System-es)
+
 # Sound System
 
 CyberTray includes a configurable sound system for audio feedback on actions.

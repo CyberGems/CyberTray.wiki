@@ -5,9 +5,7 @@
 
 ### [Inicio](Home-es)
 
-**Empieza aquí**
 - [¿Cómo se usa CyberTray?](How-Do-You-Use-es)
-
 - [Lanzador de accesos](Shortcut-Launcher-es)
 - [Esquinas activas](Hotspots-es)
 - [Telemetría neuronal](Neural-Telemetry-es)
@@ -23,9 +21,7 @@
 
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberTray?](How-Do-You-Use)
-
 - [Shortcut Launcher](Shortcut-Launcher)
 - [Hotspots](Hotspots)
 - [Neural Telemetry](Neural-Telemetry)

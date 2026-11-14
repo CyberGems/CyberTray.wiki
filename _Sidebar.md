@@ -1,6 +1,27 @@
 ## CyberTray Wiki
 
-**English** · [Español](Home-es)
+[English](Home) · [Español](Home-es)
+
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+**Empieza aquí**
+- [¿Cómo se usa CyberTray?](How-Do-You-Use-es)
+
+- [Lanzador de accesos](Shortcut-Launcher-es)
+- [Esquinas activas](Hotspots-es)
+- [Telemetría neuronal](Neural-Telemetry-es)
+- [Matriz de procesos](Process-Matrix-es)
+- [Ciber-Bóveda](Cyber-Vault-es)
+- [Apariencia](Appearance-es)
+- [Sistema de sonido](Sound-System-es)
+- [Configuración](Settings-es)
+- [Gestión de datos](Data-Management-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Preguntas frecuentes](FAQ-es)
+</details>
 
 ### [Home](Home)
 

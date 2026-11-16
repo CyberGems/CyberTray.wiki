@@ -17,6 +17,8 @@ Las **esquinas activas** te permiten abrir CyberTray con solo dejar el cursor en
 
 CyberTray se oculta automáticamente cuando aparece un aviso de UAC (escritorio seguro). Así se evita que el estante interfiera con los diálogos de seguridad del sistema.
 
+Un asistente nativo comprueba el escritorio de entrada y la posición del cursor, así los gestos de esquina ya no se activan mientras el escritorio seguro está activo: cualquier gesto en curso se descarta, el estante se oculta durante el cambio y una nueva activación espera a que el cursor salga y vuelva a entrar en una esquina activa.
+
 ---
 
 ## Consejos

@@ -17,6 +17,8 @@
 
 CyberTray automatically hides when a UAC prompt appears (secure desktop). This prevents the shelf from interfering with system security dialogs.
 
+A native helper verifies the input desktop and the cursor position, so corner gestures no longer fire while the secure desktop is active: any gesture in progress is discarded, the shelf hides during the switch, and a new activation waits for the cursor to leave and re-enter an active corner.
+
 ---
 
 ## Tips

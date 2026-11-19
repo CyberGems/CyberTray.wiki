@@ -20,9 +20,9 @@ Export your entire CyberTray configuration as a JSON file:
 - All shortcuts and categories
 - Embedded icons
 - Settings and preferences
-- Vault configuration (the PIN is stored hashed, never in clear text)
+- The vault folder setting
 
-Import restores everything from a backup file.
+The vault PIN is never written to a backup file: it is stored only as a salted hash on the device and is stripped from every export. Import restores everything else from a backup file.
 
 ## Portable edition
 

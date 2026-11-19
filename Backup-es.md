@@ -20,9 +20,9 @@ Exporta toda tu configuración de CyberTray como un archivo JSON:
 - Todos los accesos directos y categorías
 - Iconos incrustados
 - Ajustes y preferencias
-- Configuración de la caja fuerte (el PIN se guarda con hash, nunca en claro)
+- La carpeta configurada de la caja fuerte
 
-Importar restaura todo desde un archivo de copia.
+El PIN de la caja fuerte nunca se escribe en un archivo de copia: solo se guarda en el equipo como un hash con sal y se elimina de cualquier exportación. Importar restaura todo lo demás desde un archivo de copia.
 
 ## Edición portable
 

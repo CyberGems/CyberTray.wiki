@@ -6,29 +6,7 @@
 
 ## Automatic Backups
 
-CyberTray saves a copy of your configuration on a schedule, so a bad change is never final.
-
-- **Frequency**: every 6 hours, 12 hours, 24 hours or 7 days.
-- **Copies to keep**: 1, 3, 5 or 7. When the limit is reached, the oldest copy is deleted.
-- **Destination**: the default folder inside your user profile, or any folder you choose. If the chosen folder is unavailable, copies fall back to the default one and the panel says so.
-- **Back up now**: create a copy at any time, without waiting for the schedule.
-
-Every restore saves the current state first, so restoring is itself reversible.
-
----
-
-## Backup & Restore (manual)
-
-Export your entire CyberTray configuration as a JSON file:
-
-- All shortcuts and categories
-- Embedded icons
-- Settings and preferences
-- Vault configuration (the PIN is stored hashed, never in clear text)
-
-Import restores everything from a backup file.
-
----
+Automatic backups and their frequency, retention and destination are documented in [Backup](Backup).
 
 ## Updates
 

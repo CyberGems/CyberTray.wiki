@@ -2,47 +2,64 @@
 
 # Configuración
 
-Accede a toda la configuración de CyberTray desde el **Panel de configuración**.
+Abre el panel de **Ajustes** desde el menú del estante, o haz clic derecho en el icono de la bandeja y elige **Ajustes**. El panel tiene cuatro pestañas: **General**, **Apariencia**, **Respaldo y datos** y **Respaldos automáticos**. Los cambios se guardan al hacerlos y el panel confirma con **Ajustes guardados**.
 
 ---
 
-## Pestañas
+## General
 
-### General
-- Configuración del atajo global, con acciones para restablecer y borrar
-- Comportamiento al iniciar (arrancar con Windows)
-- Idioma (inglés / español)
-- Siempre encima, ocultar en zona muerta, mostrar la barra de tareas
-- Esquinas activas: esquinas habilitadas y retardo de activación
-- **Vigilante de novedades**: interruptor general más opciones de escritorio, menú Inicio y Microsoft Store, y duración del aviso
-- Volver a abrir el asistente de primer inicio
-
-### Apariencia
-- Color de acento y tema
-- Tipo de fondo e imagen
-- Nivel de desenfoque y opacidad
-- Tamaño y densidad de los iconos
-- Modo de vista (cuadrícula / lista)
-
-### Copias y datos
-- Exportar e importar la configuración como JSON
-- Restablecer los valores de fábrica: reinicia accesos, carpetas, tema, atajos y el PIN de la bóveda. Se conservan el idioma y la carpeta Archivos, y antes se guarda una copia del estado actual.
-- Borrar todos los accesos (la carpeta Archivos nunca se toca)
-
-### Copias automáticas
-- Activar o desactivar las copias programadas
-- Frecuencia (cada 6 h, 12 h, 24 h o 7 días) y número de copias a conservar
-- Carpeta de destino, copiar ahora y restaurar o borrar cualquier copia
-
-### Procesos
-- La lista de procesos en ejecución con búsqueda, orden y acción de finalizar
-
-### Archivos
-- PIN de la bóveda y tiempo de bloqueo automático
-- Ruta personalizada de la bóveda
+| Opción | Descripción |
+|---|---|
+| **Idioma** | **English** o **Español**, aplicado de inmediato a la interfaz |
+| **Monitor** | Fija el estante en una pantalla, o elige **Seguir cursor** para abrirlo donde lo actives (atajo, hotspot o bandeja). Es la opción predeterminada |
+| **Atajo global** | **Alt+Shift+T** por defecto. **Grabar nuevo** captura otra combinación, **Restablecer** vuelve a la predeterminada y **Limpiar** la elimina, dejando el icono de la bandeja como única entrada |
+| **Ocultar al perder el foco** | Activado por defecto; el estante se oculta al perder el foco |
+| **Ocultar al hacer clic en el fondo** | Desactivado por defecto; oculta el estante al hacer clic en una zona vacía |
+| **Mostrar en barra de tareas** | Desactivado por defecto |
+| **Siempre al frente** | Desactivado por defecto; mientras está anclado, el estante nunca se oculta al perder el foco |
+| **Iniciar con Windows** | Desactivado por defecto; inicia CyberTray en la bandeja al arrancar Windows |
+| **Vigilar elementos nuevos** | Desactivado por defecto. Pregunta si añadir lo que aparezca en el escritorio, el menú Inicio o Microsoft Store; esas tres fuentes están activas cuando el vigilante se enciende, y **Duración del aviso** es de 10 segundos por defecto |
+| **Sonido al abrir** | Activado por defecto. Elige un archivo MP3 o WAV, previsualízalo o restaura el predeterminado |
+| **Hotspots de esquina** | Desactivados hasta que elijas esquinas. **Esquinas activas** selecciona dónde aparece el estante, y **Retraso de activación** es de 300 ms por defecto |
+| **Volver a abrir el asistente de primer inicio** | Abre de nuevo el recorrido de bienvenida |
 
 ---
 
-## Abrir la configuración
+## Apariencia
 
-Ábrela desde el menú del estante o haz clic derecho sobre el icono de la bandeja del sistema y selecciona **Configuración**.
+| Opción | Descripción |
+|---|---|
+| **Diseño de accesos** | **Tamaño de iconos** (60 px por defecto), **Modo de vista** (Cuadrícula o Lista) y **Orden** (Alfabético A–Z, Más Usados o Agregados Recientes) |
+| **Color de acento** | Cinco presets: Cian (predeterminado), Púrpura, Ámbar, Carmesí y Esmeralda |
+| **Fondo** | **Color sólido** (predeterminado, #070B13), **Degradado** (cuatro presets) o **Imagen** (cuatro presets o tu propio archivo) |
+| **Opacidad de fondo** | 85 % por defecto |
+| **Desenfoque de fondo** | 20 por defecto |
+
+---
+
+## Respaldo y datos
+
+| Acción | Descripción |
+|---|---|
+| **Importar** | Abre el diálogo de importación y sincronización; **Sincronizar automáticamente al iniciar** está desactivado por defecto |
+| **Exportar** | Guarda la configuración como archivo JSON |
+| **Importar respaldo** | Restaura la configuración desde un archivo JSON |
+| **Abrir carpeta de datos** | Muestra la carpeta que contiene la configuración |
+| **Abrir herramientas de desarrollo** | Abre la consola de diagnóstico |
+| **Eliminar todos los accesos** | Quita todos los accesos y restaura las carpetas predeterminadas; la carpeta Archivos nunca se toca |
+| **Restablecer valores de fábrica** | Reinicia accesos, carpetas, apariencia, atajos y el PIN de la bóveda. Se conservan el idioma y la carpeta Archivos, y antes se guarda una copia del estado actual |
+
+---
+
+## Respaldos automáticos
+
+| Opción | Descripción |
+|---|---|
+| **Respaldos automáticos** | Activados por defecto |
+| **Frecuencia** | Cada 6 horas, cada 12 horas, cada 24 horas (predeterminado) o cada 7 días |
+| **Copias a conservar** | 3 por defecto; al llegar al límite se elimina la copia más antigua |
+| **Carpeta de destino** | Usar la ubicación por defecto, elegir otra carpeta, abrirla o volver a la predeterminada |
+| **Respaldar ahora** | Crea una copia de inmediato |
+| **Copias disponibles** | Restaura o elimina cualquier copia; al restaurar se guarda antes el estado actual |
+
+Los respaldos solo contienen ajustes de CyberTray: accesos, categorías, apariencia y preferencias. Tus programas y archivos nunca se incluyen. El PIN de la bóveda y su bloqueo automático están en el panel de la bóveda, y la lista de procesos se abre desde la Matriz de procesos, no desde Ajustes.

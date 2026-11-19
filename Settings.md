@@ -2,47 +2,64 @@
 
 # Settings
 
-Access all CyberTray configuration through the **Settings Panel**.
+Open the **Settings** panel from the shelf menu, or right-click the tray icon and choose **Settings**. The panel has four tabs: **General**, **Appearance**, **Backup and data**, and **Automatic backups**. Changes save as you make them and the panel confirms with **Settings saved**.
 
 ---
 
-## Tabs
+## General
 
-### General
-- Global hotkey configuration, with reset and clear actions
-- Startup behavior (launch on boot)
-- Language (English / Spanish)
-- Always on top, hide on dead zone, show taskbar
-- Corner hotspots: active corners and activation delay
-- **New-item watcher**: master switch plus Desktop, Start menu and Microsoft Store toggles, and the prompt duration
-- Reopen the first-run assistant
-
-### Appearance
-- Accent color and theme
-- Background type and image
-- Blur level and opacity
-- Icon size and density
-- View mode (grid / list)
-
-### Backup and Data
-- Export and import the configuration as JSON
-- Restore factory settings: resets shortcuts, folders, theme, hotkeys and the vault PIN. Your language and your Files folder are kept, and a backup of the current state is saved first.
-- Delete all shortcuts (the Files folder is never touched)
-
-### Automatic Backups
-- Enable or disable scheduled copies
-- Frequency (every 6 h, 12 h, 24 h or 7 days) and how many copies to keep
-- Destination folder, back up now, and restore or delete any copy
-
-### Processes
-- The running process list with search, sort and kill actions
-
-### Files
-- Vault PIN and auto-lock timeout
-- Custom vault path
+| Option | Description |
+|---|---|
+| **Language** | **English** or **Español**, applied to the interface immediately |
+| **Monitor** | Pin the shelf to one display, or **Follow cursor** to open where you activate it (hotkey, hotspot or tray). This is the default |
+| **Global hotkey** | **Alt+Shift+T** by default. **Record new** captures another combination, **Reset** restores the default and **Clear** removes it, leaving the tray icon as the only way in |
+| **Hide when unfocused** | On by default; the shelf hides when it loses focus |
+| **Hide on background click** | Off by default; hides the shelf when you click an empty area |
+| **Show in taskbar** | Off by default |
+| **Always on top** | Off by default; while pinned the shelf never hides on blur |
+| **Start with Windows** | Off by default; launches CyberTray in the tray when Windows boots |
+| **Watch for new items** | Off by default. Asks whether to add anything new found on the Desktop, the Start menu or the Microsoft Store; those three sources are on when the watcher is enabled, and **Prompt duration** is 10 seconds by default |
+| **Open sound** | On by default. Choose an MP3 or WAV file, preview it, or restore the default |
+| **Corner hotspots** | Off until you pick corners. **Active corners** selects where the shelf appears, and **Activation delay** defaults to 300 ms |
+| **Replay the first-run assistant** | Opens the onboarding tour again |
 
 ---
 
-## Accessing Settings
+## Appearance
 
-Open settings from the shelf menu or right-click the system tray icon and select **Settings**.
+| Option | Description |
+|---|---|
+| **Shortcut layout** | **Icon size** (60 px by default), **View mode** (Grid or List) and **Sort order** (Alphabetical A–Z, Most Used or Recently Added) |
+| **Accent color** | Five presets: Cyan (default), Purple, Amber, Crimson and Emerald |
+| **Background** | **Solid color** (default, #070B13), **Gradient** (four presets) or **Image** (four presets or your own file) |
+| **Background opacity** | 85% by default |
+| **Background blur** | 20 by default |
+
+---
+
+## Backup and data
+
+| Action | Description |
+|---|---|
+| **Import** | Opens the import and sync dialog; **Sync automatically on startup** is off by default |
+| **Export** | Saves the configuration as a JSON file |
+| **Import backup** | Restores a configuration from a JSON file |
+| **Open data folder** | Shows the folder that holds the configuration |
+| **Open developer tools** | Opens the diagnostics console |
+| **Delete all shortcuts** | Removes every shortcut and restores the default folders; the Files folder is never touched |
+| **Factory reset** | Resets shortcuts, folders, appearance, hotkeys and the vault PIN. Language and the Files folder are kept, and a copy of the current state is saved first |
+
+---
+
+## Automatic backups
+
+| Option | Description |
+|---|---|
+| **Automatic backups** | On by default |
+| **Frequency** | Every 6 hours, every 12 hours, every 24 hours (default) or every 7 days |
+| **Copies to keep** | 3 by default; the oldest copy is deleted when the limit is reached |
+| **Destination folder** | Use the default location, choose another folder, open it or return to the default |
+| **Back up now** | Creates a copy immediately |
+| **Available copies** | Restore or delete any copy; restoring saves the current state first |
+
+Backups contain CyberTray settings only: shortcuts, categories, appearance and preferences. Your programs and files are never included. Vault PIN and auto-lock options live in the vault panel, and the process list opens from the Process Matrix, not from Settings.

@@ -1,0 +1,52 @@
+**English** · [Español](System-Tray-es)
+
+# System Tray
+
+CyberTray is the suite's tray launcher, so its own tray icon controls the shelf. Left-clicking the icon (or pressing the global hotkey, `Alt+Shift+T` by default) shows or hides the shelf; right-clicking opens the app menu.
+
+---
+
+## Main Card
+
+| Item | Action |
+|---|---|
+| **Header** | CyberTray logo, name and version. Clicking it opens **About CyberTray**. |
+| **Status row** | `Shelf visible` or `Shelf hidden`. |
+| **Show CyberTray / Hide CyberTray** | Shows or hides the shelf. The global hotkey is shown next to it. |
+| **New shortcut...** | Adds a shortcut to the shelf. |
+| **Settings...** | Opens the settings panel. |
+
+---
+
+## Recent Shortcuts
+
+| Item | Action |
+|---|---|
+| **Recent Shortcuts** | A section label followed by the four most recently launched shortcuts. Selecting one launches it again. |
+| **No recent shortcuts** | Shown when the history is empty. |
+| **View all recent (n)** | Appears when there are more than four. It opens a flyout with up to ten entries, numbered `1`–`9` and `0` as accelerators, and the full path or target in a tooltip. |
+
+---
+
+## Help
+
+| Item | Action |
+|---|---|
+| **Documentation & Wiki** | Opens the CyberTray wiki. |
+| **Frequently Asked Questions** | Opens the wiki FAQ. |
+| **Changelog** | Opens the release list. |
+| **Official Website** | Opens cybergems.org. |
+| **Donate** | Opens the donation section of the repository. |
+| **About CyberTray...** | Opens the About panel. |
+| **Check for updates...** | Looks for a new release on demand. |
+
+`Exit` closes CyberTray and removes the icon from the tray.
+
+---
+
+## Related Behaviour
+
+- **Global hotkey** (`Alt+Shift+T` by default) toggles the shelf from anywhere. See [Installation and Setup](Installation-and-Setup).
+- **Hotspots** can also open the shelf by dwelling the cursor in a screen corner. See [Hotspots](Hotspots).
+- **Follow cursor** or a pinned display decides which monitor the shelf opens on. See [Appearance](Appearance).
+- The menu follows the shelf language, so English and Spanish labels match the rest of the app.

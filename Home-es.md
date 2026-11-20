@@ -62,6 +62,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberTray.
 - [Instalación y configuración](Installation-and-Setup-es) — Instalación, requisitos y compilación
 
 ### Referencia
+- [Atajos de teclado](Keyboard-Shortcuts-es): referencia completa de atajos
 - [Preguntas frecuentes](FAQ-es) — Preguntas habituales
 - [Historial de cambios](https://github.com/CyberGems/CyberTray/releases) — Versiones publicadas
 

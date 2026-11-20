@@ -62,6 +62,7 @@ Here you can learn about the functions and detailed usage of CyberTray.
 - [Installation & Setup](Installation-and-Setup) — Install, prerequisites, build
 
 ### Reference
+- [Keyboard Shortcuts](Keyboard-Shortcuts): Complete shortcut reference
 - [FAQ](FAQ) — Frequently asked questions
 - [Changelog](https://github.com/CyberGems/CyberTray/releases) — Release history
 

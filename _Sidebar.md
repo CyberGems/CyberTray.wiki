@@ -25,6 +25,7 @@
 - [Instalación y configuración](Installation-and-Setup-es)
 
 **Referencia**
+- [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
@@ -50,6 +51,7 @@
 - [Installation & Setup](Installation-and-Setup)
 
 **Reference**
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [FAQ](FAQ)
 
 ---

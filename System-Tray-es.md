@@ -4,6 +4,8 @@
 
 CyberTray es el lanzador de bandeja del suite, así que su propio icono controla el estante. Al hacer clic izquierdo en el icono (o al pulsar el atajo global, `Alt+Shift+T` por defecto) se muestra u oculta el estante; con el clic derecho se abre el menú de la app.
 
+La información emergente del icono sigue el formato del suite: muestra `CyberTray · Alt+Shift+T` con el atajo global actual, o solo `CyberTray` cuando no hay atajo configurado. La versión aparece únicamente en la cabecera del menú, nunca en la información emergente.
+
 ---
 
 ## Tarjeta principal

@@ -4,6 +4,8 @@
 
 CyberTray is the suite's tray launcher, so its own tray icon controls the shelf. Left-clicking the icon (or pressing the global hotkey, `Alt+Shift+T` by default) shows or hides the shelf; right-clicking opens the app menu.
 
+The icon tooltip follows the suite format: it shows `CyberTray · Alt+Shift+T` with the current global hotkey, or just `CyberTray` when no hotkey is set. The version appears only in the menu header, never in the tooltip.
+
 ---
 
 ## Main Card

@@ -32,7 +32,10 @@ La Ciber-Bóveda es una carpeta protegida con PIN para guardar archivos sensible
 
 ### ¿Puedo importar mis accesos directos actuales?
 
-Sí. Usa **Importación y sincronización de Windows** para revisar los accesos ya presentes en el sistema (escritorio, menú Inicio, carpetas personalizadas y apps de Microsoft Store) antes de añadirlos. Los accesos de Steam se resuelven al ejecutable real del juego y todos los iconos se extraen a resolución completa, así que los mosaicos muestran el logo real en lugar de un marcador genérico. También puedes arrastrar y soltar archivos `.exe` o `.lnk` directamente al estante.
+Sí. Usa **Importación y sincronización de Windows** para revisar los accesos ya presentes en el sistema (escritorio, menú Inicio, carpetas personalizadas y apps de Microsoft Store) antes de añadirlos.
+
+- Los accesos de Steam se resuelven al ejecutable real del juego y todos los iconos se extraen a resolución completa, así que los mosaicos muestran el logo real en lugar de un marcador genérico.
+- También puedes arrastrar y soltar archivos `.exe` o `.lnk` directamente al estante.
 
 ---
 

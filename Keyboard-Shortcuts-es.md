@@ -4,6 +4,8 @@
 
 CyberTray tiene un atajo global de fábrica y atajos que tú grabas para accesos concretos. La bandeja, la cuadrícula y el menú flotante también responden a teclas de navegación fijas, y los diálogos comparten el comportamiento habitual de **Esc** y **Tab**. Consulta [Configuración](Settings-es) para cambiar el atajo de la bandeja y [Lanzador de accesos](Shortcut-Launcher-es) para asignar atajos por acceso.
 
+**Los atajos de ventana usan un modificador más una tecla.** **Mayús+Tab** retrocede el foco en los diálogos, como en cualquier aplicación de Windows; el atajo de la bandeja funciona desde cualquier aplicación, así que es el que puede usar dos modificadores.
+
 ## Atajos globales
 
 | Atajo | Acción |

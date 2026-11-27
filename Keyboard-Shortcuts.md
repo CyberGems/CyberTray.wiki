@@ -4,6 +4,8 @@
 
 CyberTray has one factory global hotkey plus hotkeys you record for individual shortcuts. The shelf, grid and tray flyout also respond to fixed navigation keys, while dialogs share the usual **Esc** and **Tab** behavior. See [Settings](Settings) to change the shelf hotkey and [Shortcut Launcher](Shortcut-Launcher) to assign per-shortcut hotkeys.
 
+**Window shortcuts use one modifier plus a key.** **Shift+Tab** moves focus backwards in dialogs, as in any Windows app; the shelf hotkey works from any app, so it is the one that can use two modifiers.
+
 ## Global shortcuts
 
 | Shortcut | Action |

@@ -51,4 +51,4 @@ The icon tooltip follows the suite format: it shows `CyberTray · Alt+Shift+T` w
 - **Global hotkey** (`Alt+Shift+T` by default) toggles the shelf from anywhere. See [Installation and Setup](Installation-and-Setup).
 - **Hotspots** can also open the shelf by dwelling the cursor in a screen corner. See [Hotspots](Hotspots).
 - **Follow cursor** or a pinned display decides which monitor the shelf opens on. See [Appearance](Appearance).
-- The menu follows the shelf language, so English and Spanish labels match the rest of the app.
+- The menu follows the shelf language, so its labels match the rest of the app in all six languages.

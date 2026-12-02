@@ -10,7 +10,7 @@ Open the **Settings** panel from the shelf menu, or right-click the tray icon an
 
 | Option | Description |
 |---|---|
-| **Language** | **English** or **Español**, applied to the interface immediately |
+| **Language** | English, Español, Deutsch, Français, Italiano or Português (Brasil), applied to the interface immediately |
 | **Monitor** | Pin the shelf to one display, or **Follow cursor** to open where you activate it (hotkey, hotspot or tray). This is the default |
 | **Global hotkey** | **Alt+Shift+T** by default. **Record new** captures another combination, **Reset** restores the default and **Clear** removes it, leaving the tray icon as the only way in |
 | **Hide when unfocused** | On by default; the shelf hides when it loses focus |

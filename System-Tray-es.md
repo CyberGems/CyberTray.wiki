@@ -51,4 +51,4 @@ La información emergente del icono sigue el formato del suite: muestra `CyberTr
 - **Atajo global** (`Alt+Shift+T` por defecto) alterna el estante desde cualquier lugar. Consulta [Instalación y configuración](Installation-and-Setup-es).
 - Las **esquinas activas** también pueden abrir el estante al dejar el cursor en una esquina de la pantalla. Consulta [Esquinas activas](Hotspots-es).
 - **Seguir al cursor** o una pantalla fijada deciden en qué monitor se abre el estante. Consulta [Apariencia](Appearance-es).
-- El menú sigue el idioma del estante, así que las etiquetas en inglés y español coinciden con el resto de la app.
+- El menú sigue el idioma del estante, así que sus etiquetas coinciden con el resto de la app en los seis idiomas.

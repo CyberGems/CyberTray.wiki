@@ -10,7 +10,7 @@ Abre el panel de **Ajustes** desde el menú del estante, o haz clic derecho en e
 
 | Opción | Descripción |
 |---|---|
-| **Idioma** | **English** o **Español**, aplicado de inmediato a la interfaz |
+| **Idioma** | English, Español, Deutsch, Français, Italiano o Português (Brasil), aplicado de inmediato a la interfaz |
 | **Monitor** | Fija el estante en una pantalla, o elige **Seguir cursor** para abrirlo donde lo actives (atajo, hotspot o bandeja). Es la opción predeterminada |
 | **Atajo global** | **Alt+Shift+T** por defecto. **Grabar nuevo** captura otra combinación, **Restablecer** vuelve a la predeterminada y **Limpiar** la elimina, dejando el icono de la bandeja como única entrada |
 | **Ocultar al perder el foco** | Activado por defecto; el estante se oculta al perder el foco |

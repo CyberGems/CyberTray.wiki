@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberTray?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones**
 - [Lanzador de accesos](Shortcut-Launcher-es)
@@ -33,6 +34,7 @@
 
 **Getting Started**
 - [How Do You Use CyberTray?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Features**
 - [Shortcut Launcher](Shortcut-Launcher)

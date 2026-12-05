@@ -1,15 +1,15 @@
-## CyberTray Wiki
+# CyberTray Wiki
 
 <details>
 <summary>Español — índice</summary>
 
-### [Inicio](Home-es)
+## [Inicio](Home-es)
 
-**Primeros pasos**
+# Primeros pasos
 - [¿Cómo se usa CyberTray?](How-Do-You-Use-es)
 - [Idiomas y localización](Languages-and-Localization-es)
 
-**Funciones**
+# Funciones
 - [Lanzador de accesos](Shortcut-Launcher-es)
 - [Esquinas activas](Hotspots-es)
 - [Telemetría neuronal](Neural-Telemetry-es)
@@ -18,25 +18,25 @@
 - [Apariencia](Appearance-es)
 - [Sistema de sonido](Sound-System-es)
 
-**Configuración**
+# Configuración
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Copias de seguridad](Backup-es)
 - [Gestión de datos](Data-Management-es)
 - [Instalación y configuración](Installation-and-Setup-es)
 
-**Referencia**
+# Referencia
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
-### [Home](Home)
+## [Home](Home)
 
-**Getting Started**
+# Getting Started
 - [How Do You Use CyberTray?](How-Do-You-Use)
 - [Languages and localization](Languages-and-Localization)
 
-**Features**
+# Features
 - [Shortcut Launcher](Shortcut-Launcher)
 - [Hotspots](Hotspots)
 - [Neural Telemetry](Neural-Telemetry)
@@ -45,14 +45,14 @@
 - [Appearance](Appearance)
 - [Sound System](Sound-System)
 
-**Configuration**
+# Configuration
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Backup](Backup)
 - [Data Management](Data-Management)
 - [Installation & Setup](Installation-and-Setup)
 
-**Reference**
+# Reference
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [FAQ](FAQ)
 

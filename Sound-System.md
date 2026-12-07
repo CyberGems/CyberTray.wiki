@@ -10,7 +10,7 @@ CyberTray includes a configurable sound system for audio feedback on actions.
 
 | Event | Description |
 |---|---|
-| **Launch** | Plays when a shortcut is launched |
+| **Open** | Plays when the shelf opens |
 | **Folder navigation** | Audio feedback when browsing categories |
 
 ---
@@ -31,4 +31,4 @@ CyberTray includes a configurable sound system for audio feedback on actions.
 
 ## Configuration
 
-Enable or disable individual sound events in **Settings → Sound**. Volume follows the system master volume.
+The open sound is the only sound switch. It lives in **Settings → General** as **Open sound**; folder navigation sound has no separate toggle. Volume follows the system master volume.

@@ -10,7 +10,7 @@ CyberTray incluye un sistema de sonido configurable para dar respuesta sonora a 
 
 | Evento | Descripción |
 |---|---|
-| **Apertura** | Se reproduce al abrir un acceso |
+| **Apertura** | Se reproduce al abrir el estante |
 | **Navegación por carpetas** | Respuesta sonora al recorrer las categorías |
 
 ---
@@ -31,4 +31,4 @@ CyberTray incluye un sistema de sonido configurable para dar respuesta sonora a 
 
 ## Configuración
 
-Activa o desactiva cada evento sonoro por separado en **Configuración → Sonido**. El volumen sigue al volumen maestro del sistema.
+El sonido de apertura es el único con interruptor. Está en **Configuración → General** como **Sonido al abrir**; el sonido de navegación no tiene interruptor propio. El volumen sigue al volumen maestro del sistema.

@@ -47,7 +47,7 @@ Yes. Choose which display CyberTray appears on, or use "Follow cursor" mode to s
 
 ### How do I change the theme?
 
-Go to **Settings → Appearance** and select from 5 neon themes. You can also customize the background, blur level, and opacity.
+Go to **Settings → Appearance** and choose one of the five accent colors. You can also customize the background, blur level, and opacity.
 
 ---
 

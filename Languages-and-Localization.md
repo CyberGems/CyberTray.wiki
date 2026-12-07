@@ -24,13 +24,14 @@ The chosen language is stored in the app settings and stays active after the app
 - Tray menu entries and installer text when the installer offers a language selector.
 - Shortcut labels and help text that are part of the interface.
 
-User content is not translated. Article titles, notes, file names and clipboard items keep the language they were created in.
+Your own content is not translated. Shortcut names, folder names, paths and vault files keep the language and the names you gave them.
 
 ---
 
 ## Fallback and limitations
 
 - English is used when a translation is missing.
+- German, French, Italian and Portuguese (Brazil) have no native reviewer on record; their wording is unverified until a speaker revises it.
 - Dates and numbers follow the formatting rules of the selected language where the app supports them.
 - Screenshots in the README and wiki stay in English and Spanish. They are documentation assets, not a claim that the interface only supports two languages.
 

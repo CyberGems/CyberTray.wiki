@@ -50,7 +50,7 @@ To continue:
 ## Development
 
 ### Prerequisites
-- [Node.js](https://nodejs.org/) v22+
+- [Node.js](https://nodejs.org/) 22.22.2+ (CI uses the latest 22.x and 24.x)
 - npm
 
 ### Setup
@@ -81,11 +81,12 @@ The installer will be in the `release/` directory.
 | Bundler | Vite 6 |
 | Styling | CSS custom properties with glassmorphism |
 
-### Dual-Window Architecture
+### Window architecture
+
+The app has one main shelf window plus transient tray, watcher and pin-tip windows. There is no separate activator bar.
 
 | Window | Purpose | Behavior |
 |---|---|---|
-| **Shelf** | Main shortcut panel | Resizable, always-on-top, slide animation |
-| **Handle** | Activator bar | Non-focusable, mouse-pass-through, auto-hide |
+| **Shelf** | Main shortcut panel | Fixed-size work-area overlay; resizing is disabled; always-on-top only when enabled |
 
-Communication uses Electron IPC via `contextBridge`. Hotspot polling runs at 100ms intervals.
+Communication uses Electron IPC via `contextBridge`. A native helper checks the input desktop before a corner gesture fires. Hotspot sampling starts at 100 ms and settles to 250 ms away from a corner.

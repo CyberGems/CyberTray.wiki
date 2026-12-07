@@ -50,7 +50,7 @@ Para continuar:
 ## Desarrollo
 
 ### Requisitos previos
-- [Node.js](https://nodejs.org/) v22+
+- [Node.js](https://nodejs.org/) 22.22.2+ (CI usa la última 22.x y 24.x)
 - npm
 
 ### Preparación
@@ -81,11 +81,12 @@ El instalador se genera en el directorio `release/`.
 | Empaquetador | Vite 6 |
 | Estilos | Propiedades CSS personalizadas con glassmorphism |
 
-### Arquitectura de doble ventana
+### Arquitectura de ventanas
+
+La app tiene una ventana principal de estante más ventanas transitorias de bandeja, vigilante y punta de fijación. No existe una barra activadora independiente.
 
 | Ventana | Función | Comportamiento |
 |---|---|---|
-| **Estante** | Panel principal de accesos | Redimensionable, siempre encima, animación de deslizamiento |
-| **Asa** | Barra de activación | No recibe el foco, deja pasar el ratón, se oculta automáticamente |
+| **Estante** | Panel principal de accesos | Superposición de área de trabajo de tamaño fijo; redimensionamiento desactivado; siempre al frente solo cuando está activado |
 
-La comunicación usa IPC de Electron mediante `contextBridge`. El sondeo de esquinas activas se ejecuta en intervalos de 100 ms.
+La comunicación usa IPC de Electron mediante `contextBridge`. Un asistente nativo comprueba el escritorio de entrada antes de admitir un gesto de esquina. El sondeo empieza en 100 ms y baja a 250 ms lejos de una esquina.

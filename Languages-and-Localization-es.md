@@ -24,13 +24,14 @@ El idioma elegido se guarda en la configuración de la app y sigue activo despu�
 - Entradas del menú de bandeja y textos del instalador cuando ofrece selector de idioma.
 - Etiquetas de atajos y textos de ayuda que forman parte de la interfaz.
 
-El contenido del usuario no se traduce. Los títulos de artículos, notas, nombres de archivo y elementos del portapapeles conservan el idioma en que se crearon.
+Tu contenido no se traduce. Los nombres de accesos, carpetas, rutas y archivos de la bóveda conservan el idioma y los nombres que les diste.
 
 ---
 
 ## Reserva y limitaciones
 
 - Se usa el inglés cuando falta una traducción.
+- El alemán, el francés, el italiano y el portugués (Brasil) no tienen revisor nativo registrado; su redacción está sin verificar hasta que la revise un hablante.
 - Las fechas y los números siguen las reglas del idioma seleccionado cuando la app lo admite.
 - Las capturas del README y la wiki se mantienen en inglés y español. Son material de documentación, no una afirmación de que la interfaz solo admita dos idiomas.
 

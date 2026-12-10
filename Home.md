@@ -6,7 +6,7 @@
 
 <h1 align="center">Welcome to the CyberTray Wiki!</h1>
 
-**CyberTray** is a high-performance system tray launcher and dock for Windows with hotspots, system monitoring, process manager, and a PIN-protected file vault. It provides an instant-access launchpad to organize, search, and launch applications, files, and URLs, all wrapped in a stunning neon glassmorphic interface.
+**CyberTray** is a high-performance system tray launcher and dock for Windows with hotspots, system monitoring and a process manager. It provides an instant-access launchpad to organize, search, and launch applications, files, and URLs, all wrapped in a stunning neon glassmorphic interface.
 
 Here you can learn about the functions and detailed usage of CyberTray.
 
@@ -24,7 +24,6 @@ Here you can learn about the functions and detailed usage of CyberTray.
 | **Hotspots** | Trigger by dwelling cursor in any screen corner |
 | **Telemetry** | Real-time RAM, CPU, disk, and VRAM monitoring |
 | **Process Matrix** | View and kill running processes |
-| **Cyber-Vault** | PIN-protected secure file storage |
 | **Appearance** | 5 neon themes, custom backgrounds, grid or list layout |
 | **Sounds** | Launch sounds, custom audio, folder navigation feedback |
 
@@ -54,7 +53,6 @@ The full per-app statement, including the list of automatic connections and how 
 - [Hotspots](Hotspots): Screen corner activation with configurable delay
 - [Neural Telemetry](Neural-Telemetry): Real-time system monitoring (RAM, CPU, disk, VRAM)
 - [Process Matrix](Process-Matrix): View and kill running processes
-- [Cyber-Vault](Cyber-Vault): PIN-protected secure file storage
 
 ### Customization
 - [Appearance](Appearance): Themes, backgrounds, blur, opacity, icon size

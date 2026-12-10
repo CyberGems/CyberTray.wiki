@@ -14,7 +14,6 @@
 - [Esquinas activas](Hotspots-es)
 - [Telemetría neuronal](Neural-Telemetry-es)
 - [Matriz de procesos](Process-Matrix-es)
-- [Ciber-Bóveda](Cyber-Vault-es)
 - [Apariencia](Appearance-es)
 - [Sistema de sonido](Sound-System-es)
 
@@ -41,7 +40,6 @@
 - [Hotspots](Hotspots)
 - [Neural Telemetry](Neural-Telemetry)
 - [Process Matrix](Process-Matrix)
-- [Cyber-Vault](Cyber-Vault)
 - [Appearance](Appearance)
 - [Sound System](Sound-System)
 

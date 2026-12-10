@@ -6,7 +6,7 @@
 
 <h1 align="center">¡Bienvenido al wiki de CyberTray!</h1>
 
-**CyberTray** es un lanzador y dock de alto rendimiento para la bandeja del sistema de Windows, con esquinas activas, monitorización del sistema, gestor de procesos y una bóveda de archivos protegida con PIN. Ofrece una plataforma de acceso instantáneo para organizar, buscar y abrir aplicaciones, archivos y URLs, todo envuelto en una interfaz neón con efecto de cristal.
+**CyberTray** es un lanzador y dock de alto rendimiento para la bandeja del sistema de Windows, con esquinas activas, monitorización del sistema y un gestor de procesos. Ofrece una plataforma de acceso instantáneo para organizar, buscar y abrir aplicaciones, archivos y URLs, todo envuelto en una interfaz neón con efecto de cristal.
 
 Aquí puedes consultar las funciones y el uso detallado de CyberTray.
 
@@ -24,7 +24,6 @@ Aquí puedes consultar las funciones y el uso detallado de CyberTray.
 | **Esquinas activas** | Se activan al dejar el cursor en cualquier esquina de la pantalla |
 | **Telemetría** | Monitorización en tiempo real de RAM, CPU, disco y VRAM |
 | **Matriz de procesos** | Ver y finalizar los procesos en ejecución |
-| **Ciber-Bóveda** | Almacenamiento seguro de archivos protegido con PIN |
 | **Apariencia** | 5 temas neón, fondos personalizados y disposición en cuadrícula o lista |
 | **Sonidos** | Sonidos de apertura, audio personalizado y respuesta al navegar por carpetas |
 
@@ -54,7 +53,6 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 - [Esquinas activas](Hotspots-es): activación desde las esquinas de la pantalla con retardo configurable
 - [Telemetría neuronal](Neural-Telemetry-es): monitorización del sistema en tiempo real (RAM, CPU, disco y VRAM)
 - [Matriz de procesos](Process-Matrix-es): ver y finalizar los procesos en ejecución
-- [Ciber-Bóveda](Cyber-Vault-es): almacenamiento seguro de archivos protegido con PIN
 
 ### Personalización
 - [Apariencia](Appearance-es): temas, fondos, desenfoque, opacidad y tamaño de iconos

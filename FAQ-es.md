@@ -6,7 +6,7 @@
 
 ### ¿Qué es CyberTray?
 
-CyberTray es un lanzador y dock de alto rendimiento para la bandeja del sistema de Windows, con esquinas activas, monitorización del sistema, gestor de procesos y una bóveda de archivos protegida con PIN. Ofrece una plataforma de acceso instantáneo que sirve como alternativa elegante al menú Inicio para organizar accesos, vigilar el sistema y guardar archivos de forma segura.
+CyberTray es un lanzador y dock de alto rendimiento para la bandeja del sistema de Windows, con esquinas activas, monitorización del sistema y un gestor de procesos. Ofrece una plataforma de acceso instantáneo que sirve como alternativa elegante al menú Inicio para organizar accesos y vigilar el sistema.
 
 ---
 
@@ -21,12 +21,6 @@ CyberTray es un lanzador y dock de alto rendimiento para la bandeja del sistema 
 ### Windows muestra una advertencia de SmartScreen al instalar
 
 Es lo esperado en las versiones nuevas hasta que Windows acumule reputación suficiente para el archivo; consulta [Instalación y configuración](Installation-and-Setup-es#windows-smartscreen): haz clic en **Más información** y después en **Ejecutar de todos modos**.
-
----
-
-### ¿Cómo funciona la Ciber-Bóveda?
-
-La Ciber-Bóveda es una carpeta protegida con PIN para guardar archivos sensibles. Activa la protección con PIN en Configuración → Bóveda, define un tiempo de bloqueo automático y usa la función «Barrido de escritorio» para mover todos los archivos del escritorio a la bóveda.
 
 ---
 

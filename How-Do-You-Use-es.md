@@ -50,21 +50,7 @@ Más información: [Telemetría neuronal](Neural-Telemetry-es), [Matriz de proce
 
 ---
 
-## 4. Proteger archivos privados tras un PIN
-
-Tienes documentos que no quieres que nadie abra por accidente.
-
-1. Muévelos a la **Ciber-Bóveda**.
-2. Define un PIN.
-3. Permanecen bloqueados ahí hasta que los desbloquees, separados de tus archivos normales.
-
-Consejo: exporta una copia de tu configuración para que los accesos, las categorías y los ajustes de la bóveda sobrevivan a una reinstalación.
-
-Más información: [Ciber-Bóveda](Cyber-Vault-es), [Gestión de datos](Data-Management-es)
-
----
-
-## 5. Abrir todo tu entorno con un clic
+## 4. Abrir todo tu entorno con un clic
 
 Cada mañana abres las mismas 4 cosas: correo, navegador, editor y música.
 
@@ -78,7 +64,7 @@ Más información: [Lanzador de accesos](Shortcut-Launcher-es)
 
 ---
 
-## 6. Dejarlo a tu gusto
+## 5. Dejarlo a tu gusto
 
 Acabas de instalarlo y el neón por defecto no termina de encajarte.
 
@@ -97,5 +83,5 @@ Más información: [Apariencia](Appearance-es), [Sistema de sonido](Sound-System
 Cuando uno de estos pasos te resulte natural, explora el resto a tu ritmo:
 
 - [Lanzador de accesos](Shortcut-Launcher-es), [Esquinas activas](Hotspots-es)
-- [Telemetría neuronal](Neural-Telemetry-es), [Matriz de procesos](Process-Matrix-es), [Ciber-Bóveda](Cyber-Vault-es)
+- [Telemetría neuronal](Neural-Telemetry-es), [Matriz de procesos](Process-Matrix-es)
 - [Apariencia](Appearance-es), [Configuración](Settings-es), [Preguntas frecuentes](FAQ-es)

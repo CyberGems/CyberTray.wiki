@@ -22,7 +22,7 @@
 
 La misma versión incluye también `CyberTray-Portable-x.x.x.exe`, un único ejecutable que no necesita instalación:
 
-- Guárdalo en cualquier carpeta; los ajustes, las copias y la bóveda se guardan en una carpeta `data` creada a su lado, así que la instalación entera puede viajar en un USB.
+- Guárdalo en cualquier carpeta; los ajustes y las copias se guardan en una carpeta `data` creada a su lado, así que la instalación entera puede viajar en un USB.
 - El inicio automático registra el propio archivo portable, ya que el proceso en ejecución vive en una copia temporal.
 - No hay actualización silenciosa: el actualizador te lleva a la página de versiones y Acerca de explica el proceso manual. Sustituye el ejecutable y conserva la carpeta `data` para actualizar.
 

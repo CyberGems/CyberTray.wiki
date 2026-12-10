@@ -24,7 +24,7 @@ El idioma elegido se guarda en la configuración de la app y sigue activo despu�
 - Entradas del menú de bandeja y textos del instalador cuando ofrece selector de idioma.
 - Etiquetas de atajos y textos de ayuda que forman parte de la interfaz.
 
-Tu contenido no se traduce. Los nombres de accesos, carpetas, rutas y archivos de la bóveda conservan el idioma y los nombres que les diste.
+Tu contenido no se traduce. Los nombres de accesos, carpetas y rutas conservan el idioma y los nombres que les diste.
 
 ---
 

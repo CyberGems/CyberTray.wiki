@@ -46,8 +46,8 @@ Open the **Settings** panel from the shelf menu, or right-click the tray icon an
 | **Import backup** | Restores a configuration from a JSON file |
 | **Open data folder** | Shows the folder that holds the configuration |
 | **Open developer tools** | Opens the diagnostics console |
-| **Delete all shortcuts** | Removes every shortcut and restores the default folders; the Files folder is never touched |
-| **Factory reset** | Resets shortcuts, folders, appearance, hotkeys and the vault PIN. Language and the Files folder are kept, and a copy of the current state is saved first |
+| **Delete all shortcuts** | Removes every shortcut and restores the default folders |
+| **Factory reset** | Resets shortcuts, folders, appearance and hotkeys. Your language is kept, and a copy of the current state is saved first |
 
 ---
 
@@ -62,4 +62,4 @@ Open the **Settings** panel from the shelf menu, or right-click the tray icon an
 | **Back up now** | Creates a copy immediately |
 | **Available copies** | Restore or delete any copy; restoring saves the current state first |
 
-Backups contain CyberTray settings only: shortcuts, categories, appearance and preferences. Your programs and files are never included. Vault PIN and auto-lock options live in the vault panel, and the process list opens from the Process Matrix, not from Settings.
+Backups contain CyberTray settings only: shortcuts, categories, appearance and preferences. Your programs and files are never included. The process list opens from the Process Matrix, not from Settings.

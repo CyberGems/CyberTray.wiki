@@ -50,21 +50,7 @@ Learn more: [Neural Telemetry](Neural-Telemetry), [Process Matrix](Process-Matri
 
 ---
 
-## 4. Hide private files behind a PIN
-
-You have documents you do not want anyone opening by accident.
-
-1. Move them into the **Cyber-Vault**.
-2. Set a PIN.
-3. They stay locked there until you unlock them, separate from your normal files.
-
-Tip: export a backup of your setup so shortcuts, categories, and vault settings survive a reinstall.
-
-Learn more: [Cyber-Vault](Cyber-Vault), [Data Management](Data-Management)
-
----
-
-## 5. Launch a whole setup with one click
+## 4. Launch a whole setup with one click
 
 Every morning you open the same 4 things: mail, browser, editor, music.
 
@@ -78,7 +64,7 @@ Learn more: [Shortcut Launcher](Shortcut-Launcher)
 
 ---
 
-## 6. Make it look like yours
+## 5. Make it look like yours
 
 You just installed it and the default neon is not quite your vibe.
 
@@ -97,5 +83,5 @@ Learn more: [Appearance](Appearance), [Sound System](Sound-System)
 Once one of these feels natural, explore the rest at your own pace:
 
 - [Shortcut Launcher](Shortcut-Launcher), [Hotspots](Hotspots)
-- [Neural Telemetry](Neural-Telemetry), [Process Matrix](Process-Matrix), [Cyber-Vault](Cyber-Vault)
+- [Neural Telemetry](Neural-Telemetry), [Process Matrix](Process-Matrix)
 - [Appearance](Appearance), [Settings](Settings), [FAQ](FAQ)

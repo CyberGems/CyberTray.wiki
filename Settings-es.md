@@ -46,8 +46,8 @@ Abre el panel de **Ajustes** desde el menú del estante, o haz clic derecho en e
 | **Importar respaldo** | Restaura la configuración desde un archivo JSON |
 | **Abrir carpeta de datos** | Muestra la carpeta que contiene la configuración |
 | **Abrir herramientas de desarrollo** | Abre la consola de diagnóstico |
-| **Eliminar todos los accesos** | Quita todos los accesos y restaura las carpetas predeterminadas; la carpeta Archivos nunca se toca |
-| **Restablecer valores de fábrica** | Reinicia accesos, carpetas, apariencia, atajos y el PIN de la bóveda. Se conservan el idioma y la carpeta Archivos, y antes se guarda una copia del estado actual |
+| **Eliminar todos los accesos** | Quita todos los accesos y restaura las carpetas predeterminadas |
+| **Restablecer valores de fábrica** | Reinicia accesos, carpetas, apariencia y atajos. Se conserva el idioma, y antes se guarda una copia del estado actual |
 
 ---
 
@@ -62,4 +62,4 @@ Abre el panel de **Ajustes** desde el menú del estante, o haz clic derecho en e
 | **Respaldar ahora** | Crea una copia de inmediato |
 | **Copias disponibles** | Restaura o elimina cualquier copia; al restaurar se guarda antes el estado actual |
 
-Los respaldos solo contienen ajustes de CyberTray: accesos, categorías, apariencia y preferencias. Tus programas y archivos nunca se incluyen. El PIN de la bóveda y su bloqueo automático están en el panel de la bóveda, y la lista de procesos se abre desde la Matriz de procesos, no desde Ajustes.
+Los respaldos solo contienen ajustes de CyberTray: accesos, categorías, apariencia y preferencias. Tus programas y archivos nunca se incluyen. La lista de procesos se abre desde la Matriz de procesos, no desde Ajustes.

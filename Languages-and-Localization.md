@@ -24,7 +24,7 @@ The chosen language is stored in the app settings and stays active after the app
 - Tray menu entries and installer text when the installer offers a language selector.
 - Shortcut labels and help text that are part of the interface.
 
-Your own content is not translated. Shortcut names, folder names, paths and vault files keep the language and the names you gave them.
+Your own content is not translated. Shortcut names, folder names and paths keep the language and the names you gave them.
 
 ---
 

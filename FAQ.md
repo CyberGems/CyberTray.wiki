@@ -6,7 +6,7 @@
 
 ### What is CyberTray?
 
-CyberTray is a high-performance system tray launcher and dock for Windows with hotspots, system monitoring, process manager, and a PIN-protected file vault. It provides an instant-access launchpad serving as a sleek Start Menu alternative for organized shortcuts, system monitoring, and secure file storage.
+CyberTray is a high-performance system tray launcher and dock for Windows with hotspots, system monitoring and a process manager. It provides an instant-access launchpad serving as a sleek Start Menu alternative for organized shortcuts and system monitoring.
 
 ---
 
@@ -21,12 +21,6 @@ CyberTray is a high-performance system tray launcher and dock for Windows with h
 ### Windows shows a SmartScreen warning on install
 
 Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
-
----
-
-### How does the Cyber-Vault work?
-
-The Cyber-Vault is a PIN-protected folder for storing sensitive files. Enable PIN protection in Settings → Vault, set an auto-lock timeout, and use the "Desktop Sweep" feature to move all desktop files into the vault.
 
 ---
 

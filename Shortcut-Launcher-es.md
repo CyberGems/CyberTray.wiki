@@ -75,6 +75,10 @@ El vigilante se ofrece a añadir accesos a medida que aparecen, sin que tengas q
 - Anida carpetas dentro de categorías para una organización más profunda
 - Navega con el árbol de carpetas de la barra lateral
 
+![Contenido de la carpeta abierto desde el árbol de la barra lateral](images/wiki-shelf-folders-es.png)
+
+*El estante con la carpeta Desarrollo abierta: la ruta de navegación muestra TODOS / DESARROLLO y la barra lateral resalta la carpeta activa.*
+
 ### Favoritos
 Marca los accesos más usados como **favoritos** para tenerlos a mano en lo alto del estante.
 

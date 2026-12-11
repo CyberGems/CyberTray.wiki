@@ -75,6 +75,10 @@ The watcher offers to add shortcuts as they appear, without you opening the shel
 - Nest folders within categories for deeper organization
 - Navigate with the folder tree sidebar
 
+![Folder contents opened from the sidebar tree](images/wiki-shelf-folders-en.png)
+
+*The shelf with the Development folder open: the breadcrumb shows ALL / DEVELOPMENT and the sidebar highlights the active folder.*
+
 ### Favorites
 Mark frequently used shortcuts as **favorites** for quick access at the top of the shelf.
 

@@ -11,6 +11,10 @@ Las **esquinas activas** te permiten abrir CyberTray con solo dejar el cursor en
 - **Esquina de activación** — Elige qué esquina abre CyberTray (superior izquierda, superior derecha, inferior izquierda o inferior derecha)
 - **Retardo** — Tiempo de permanencia configurable antes de activarse (evita disparos accidentales)
 
+![Sección de hotspots de esquina en Ajustes](images/wiki-hotspots-es.png)
+
+*La sección HOTSPOTS DE ESQUINA de Ajustes (pestaña GENERAL): el diagrama de esquinas activas y el control de retardo de activación.*
+
 ---
 
 ## Guardia de escritorio seguro de UAC

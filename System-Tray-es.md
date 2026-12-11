@@ -28,6 +28,10 @@ La información emergente del icono sigue el formato del suite: muestra `CyberTr
 | **Ningún acceso reciente** | Se muestra cuando el historial está vacío. |
 | **Ver todos los recientes (n)** | Aparece cuando hay más de cuatro. Abre un panel con hasta diez entradas, numeradas `1`–`9` y `0` como atajos, con la ruta o el destino completo en una información emergente. |
 
+![Menú de la bandeja con el panel de accesos recientes abierto](images/wiki-tray-flyout-es.png)
+
+*El menú de la bandeja con el panel de accesos recientes abierto: entradas numeradas del 1 al 6 con sus iconos, más el disparador «Ver todos los recientes».*
+
 ---
 
 ## Ayuda

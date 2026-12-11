@@ -11,6 +11,10 @@
 - **Activation Corner** — Choose which corner triggers CyberTray (top-left, top-right, bottom-left, bottom-right)
 - **Delay** — Configurable dwell time before activation (prevents accidental triggers)
 
+![Corner hotspots section in Settings](images/wiki-hotspots-en.png)
+
+*The Corner Hotspots section of Settings (General tab): the active-corners diagram and the activation-delay slider.*
+
 ---
 
 ## UAC Secure Desktop Guard

@@ -28,6 +28,10 @@ The icon tooltip follows the suite format: it shows `CyberTray · Alt+Shift+T` w
 | **No recent shortcuts** | Shown when the history is empty. |
 | **View all recent (n)** | Appears when there are more than four. It opens a flyout with up to ten entries, numbered `1`–`9` and `0` as accelerators, and the full path or target in a tooltip. |
 
+![Tray menu with the recent shortcuts flyout open](images/wiki-tray-flyout-en.png)
+
+*The tray menu with the recent-shortcuts flyout open: entries numbered 1 to 6 with their icons, plus the "View all recent" trigger.*
+
 ---
 
 ## Help

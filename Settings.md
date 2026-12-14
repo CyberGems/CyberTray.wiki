@@ -31,7 +31,8 @@ Open the **Settings** panel from the shelf menu, or right-click the tray icon an
 |---|---|
 | **Shortcut layout** | **Icon size** (60 px by default), **View mode** (Grid or List) and **Sort order** (Alphabetical A–Z, Most Used or Recently Added) |
 | **Accent color** | Five presets: Cyan (default), Purple, Amber, Crimson and Emerald |
-| **Background** | **Solid color** (default, #070B13), **Gradient** (four presets) or **Image** (four presets or your own file) |
+| **Surface** | **Default**, **Gray** or **Light**; sets the tone of the whole interface and keeps the accent you picked |
+| **Background** | **Gradient** (four presets) or **Image** (four original presets or your own file) |
 | **Background opacity** | 85% by default |
 | **Background blur** | 20 by default |
 

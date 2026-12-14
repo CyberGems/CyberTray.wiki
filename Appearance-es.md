@@ -2,15 +2,15 @@
 
 # Apariencia
 
-CyberTray ofrece una personalización visual muy amplia para adaptarse a la estética de tu escritorio.
+CyberTray ofrece una personalización visual muy amplia para adaptarse a la estética de tu escritorio. El color de acento y la superficie se eligen por separado, así que cualquiera de los cinco acentos funciona sobre cualquier superficie.
 
 ---
 
-## Temas neón
+## Colores de acento
 
-Elige entre 5 temas neón predefinidos:
+Elige entre 5 acentos predefinidos:
 
-| Tema | Color |
+| Acento | Color |
 |---|---|
 | **Netrunner Cyan** | Cian (#00F0FF) |
 | **Synthetic Purple** | Morado (#A855F7) |
@@ -20,17 +20,28 @@ Elige entre 5 temas neón predefinidos:
 
 ---
 
+## Superficies
+
+La superficie marca el tono de toda la interfaz, y al cambiarla se mantiene el acento que elegiste.
+
+- **Predeterminada** — El estilo neón oscuro, y el valor que ya usan las instalaciones existentes
+- **Gris** — Tonos grises sobrios en toda la interfaz, salvo la marca
+- **Claro** — Blancos cálidos, nunca blanco puro
+
+---
+
 ## Fondo
 
 ### Tipos
-- **Color sólido** — Fondo de un solo color
 - **Degradados predefinidos** — Combinaciones de degradado ya configuradas
-- **Imágenes integradas** — 4 fondos incluidos
+- **Imágenes integradas** — Cuatro fondos originales dibujados para CyberTray; cada uno tiene variante clara
 - **Imagen personalizada** — Usa tu propio archivo de imagen
 
 ### Efectos
 - **Nivel de desenfoque** — Intensidad ajustable del desenfoque del fondo (glassmorphism)
 - **Opacidad** — Control de la transparencia del fondo
+
+Los preajustes siguen la superficie que elijas: en Claro, CyberTray carga el arte claro y suaviza la imagen personalizada con un filtro más pálido.
 
 ---
 

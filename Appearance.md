@@ -43,6 +43,8 @@ The surface sets the tone of the whole interface, and changing it keeps the acce
 
 The presets follow the surface you chose: on Light, CyberTray loads the Light artwork and softens a custom image with a paler filter.
 
+![Appearance settings on the Light surface with the four built-in backgrounds](images/wiki-appearance-light-en.png)
+
 ---
 
 ## Layout

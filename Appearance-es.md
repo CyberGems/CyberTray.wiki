@@ -43,6 +43,8 @@ La superficie marca el tono de toda la interfaz, y al cambiarla se mantiene el a
 
 Los preajustes siguen la superficie que elijas: en Claro, CyberTray carga el arte claro y suaviza la imagen personalizada con un filtro más pálido.
 
+![Ajustes de apariencia en la superficie clara con los cuatro fondos integrados](images/wiki-appearance-light-es.png)
+
 ---
 
 ## Disposición

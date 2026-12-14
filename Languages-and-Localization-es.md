@@ -31,7 +31,6 @@ Tu contenido no se traduce. Los nombres de accesos, carpetas y rutas conservan e
 ## Reserva y limitaciones
 
 - Se usa el inglés cuando falta una traducción.
-- El alemán, el francés, el italiano y el portugués (Brasil) no tienen revisor nativo registrado; su redacción está sin verificar hasta que la revise un hablante.
 - Las fechas y los números siguen las reglas del idioma seleccionado cuando la app lo admite.
 - Las capturas del README y la wiki se mantienen en inglés y español. Son material de documentación, no una afirmación de que la interfaz solo admita dos idiomas.
 

@@ -31,7 +31,6 @@ Your own content is not translated. Shortcut names, folder names and paths keep 
 ## Fallback and limitations
 
 - English is used when a translation is missing.
-- German, French, Italian and Portuguese (Brazil) have no native reviewer on record; their wording is unverified until a speaker revises it.
 - Dates and numbers follow the formatting rules of the selected language where the app supports them.
 - Screenshots in the README and wiki stay in English and Spanish. They are documentation assets, not a claim that the interface only supports two languages.
 

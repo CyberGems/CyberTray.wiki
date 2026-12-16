@@ -41,7 +41,7 @@ Sí. Elige en qué pantalla aparece CyberTray o usa el modo «Seguir al cursor»
 
 ### ¿Cómo cambio el tema?
 
-Ve a **Configuración → Apariencia** y elige uno de los cinco colores de acento. También puedes personalizar el fondo, el nivel de desenfoque y la opacidad.
+Ve a **Configuración → Apariencia** y elige uno de los seis colores de acento. También puedes personalizar el fondo, el nivel de desenfoque y la opacidad.
 
 ---
 

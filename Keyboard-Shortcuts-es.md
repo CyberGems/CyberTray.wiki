@@ -4,6 +4,8 @@
 
 CyberTray tiene un atajo global de fábrica y atajos que tú grabas para accesos concretos. La bandeja, la cuadrícula y el menú flotante también responden a teclas de navegación fijas, y los diálogos comparten el comportamiento habitual de **Esc** y **Tab**. Consulta [Configuración](Settings-es) para cambiar el atajo de la bandeja y [Lanzador de accesos](Shortcut-Launcher-es) para asignar atajos por acceso.
 
+Pulsa **Ctrl+/** o elige **Ayuda > Atajos de teclado** en el menú Más, o en el menú de la bandeja, para abrir la hoja de referencia integrada. Muestra las combinaciones fijas y tus atajos globales actuales, con buscador y los controles habituales de cierre de los modales.
+
 **Los atajos de ventana usan un modificador más una tecla.** **Mayús+Tab** retrocede el foco en los diálogos, como en cualquier aplicación de Windows; el atajo de la bandeja funciona desde cualquier aplicación, así que es el que puede usar dos modificadores.
 
 ## Atajos globales
@@ -50,5 +52,7 @@ CyberTray tiene un atajo global de fábrica y atajos que tú grabas para accesos
 | --- | --- |
 | **Esc** | Cerrar diálogos, menús y paneles. |
 | **Tab** / **Mayús+Tab** | Mover el foco dentro de los diálogos. |
+| **Ctrl+/** | Abrir la hoja de atajos de teclado. |
+| **Ctrl+F** | Enfocar el buscador de Configuración. |
 
 - Las esquinas activas son gestos de permanencia del cursor, no teclas, y la Matriz de procesos solo usa controles de puntero. Consulta [Esquinas activas](Hotspots-es).

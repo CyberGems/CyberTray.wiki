@@ -4,6 +4,8 @@
 
 CyberTray has one factory global hotkey plus hotkeys you record for individual shortcuts. The shelf, grid and tray flyout also respond to fixed navigation keys, while dialogs share the usual **Esc** and **Tab** behavior. See [Settings](Settings) to change the shelf hotkey and [Shortcut Launcher](Shortcut-Launcher) to assign per-shortcut hotkeys.
 
+Press **Ctrl+/** or choose **Help > Keyboard shortcuts** in the More menu, or in the tray menu, to open the built-in reference sheet. It shows the fixed combinations and your current global hotkeys, with search and the usual modal close controls.
+
 **Window shortcuts use one modifier plus a key.** **Shift+Tab** moves focus backwards in dialogs, as in any Windows app; the shelf hotkey works from any app, so it is the one that can use two modifiers.
 
 ## Global shortcuts
@@ -50,5 +52,7 @@ CyberTray has one factory global hotkey plus hotkeys you record for individual s
 | --- | --- |
 | **Esc** | Close dialogs, menus and panels. |
 | **Tab** / **Shift+Tab** | Move focus inside dialogs. |
+| **Ctrl+/** | Open the keyboard shortcuts sheet. |
+| **Ctrl+F** | Focus the search field in Settings. |
 
 - Corner hotspots are cursor-dwell gestures rather than keys, and the Process Matrix uses pointer controls only. See [Hotspots](Hotspots).

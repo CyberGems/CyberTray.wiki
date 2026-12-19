@@ -6,6 +6,8 @@ CyberTray has one factory global hotkey plus hotkeys you record for individual s
 
 Press **Ctrl+/** or choose **Help > Keyboard shortcuts** in the More menu, or in the tray menu, to open the built-in reference sheet. It shows the fixed combinations and your current global hotkeys, with search and the usual modal close controls.
 
+![Keyboard shortcuts sheet with grouped shortcuts and search field](images/wiki-shortcuts-modal-en.png)
+
 **Window shortcuts use one modifier plus a key.** **Shift+Tab** moves focus backwards in dialogs, as in any Windows app; the shelf hotkey works from any app, so it is the one that can use two modifiers.
 
 ## Global shortcuts

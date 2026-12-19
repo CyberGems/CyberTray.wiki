@@ -6,6 +6,8 @@ CyberTray tiene un atajo global de fábrica y atajos que tú grabas para accesos
 
 Pulsa **Ctrl+/** o elige **Ayuda > Atajos de teclado** en el menú Más, o en el menú de la bandeja, para abrir la hoja de referencia integrada. Muestra las combinaciones fijas y tus atajos globales actuales, con buscador y los controles habituales de cierre de los modales.
 
+![Hoja de atajos de teclado con grupos de atajos y buscador](images/wiki-shortcuts-modal-es.png)
+
 **Los atajos de ventana usan un modificador más una tecla.** **Mayús+Tab** retrocede el foco en los diálogos, como en cualquier aplicación de Windows; el atajo de la bandeja funciona desde cualquier aplicación, así que es el que puede usar dos modificadores.
 
 ## Atajos globales

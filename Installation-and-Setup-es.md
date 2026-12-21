@@ -43,6 +43,18 @@ Para continuar:
 
 ---
 
+## Primer arranque
+
+En una instalación nueva sin accesos guardados, CyberTray abre un diálogo de bienvenida de tres pasos:
+
+1. **Bienvenida**: elige el idioma de la interfaz
+2. **Trae tus accesos**: selecciona Escritorio, Menú Inicio y Apps de Microsoft Store que quieras explorar, o elige **EMPEZAR VACÍO**. Los accesos originales nunca se mueven ni se eliminan, y se omiten desinstaladores y enlaces auxiliares
+3. **Tu atajo global**: define el atajo que muestra u oculta CyberTray, o límpialo para usar solo el icono de la bandeja. El paso también indica cuántos accesos se importaron.
+
+Cierra el diálogo con el botón X para terminar antes con las opciones elegidas hasta ese momento. El asistente solo aparece automáticamente en un perfil nuevo; para volver a abrirlo, usa **Configuración → General → Ver introducción de nuevo → Abrir**. Los accesos importados se pueden revisar, volver a explorar o deshacer más adelante en Configuración, dentro de Gestión de datos.
+
+---
+
 ## Atajos de teclado
 
 | Tecla | Acción | Ámbito |

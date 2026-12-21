@@ -43,6 +43,18 @@ To continue:
 
 ---
 
+## First run
+
+On a new installation with no saved shortcuts, CyberTray opens a three-step welcome dialog:
+
+1. **Welcome**: choose the interface language
+2. **Bring your shortcuts**: select Desktop, Start Menu and Microsoft Store apps to scan, or choose **START EMPTY**. Original shortcuts are never moved or deleted, and uninstallers and auxiliary links are skipped
+3. **Your global hotkey**: set the shortcut that shows or hides CyberTray, or clear it to use the tray icon only. The step also reports how many shortcuts were imported.
+
+Close the dialog with the X button to finish early with the choices made so far. The wizard only appears automatically on a fresh profile; to reopen it, use **Settings → General → View introduction again → Open**. Imported shortcuts can be reviewed, rescanned or undone later in Settings under Data management.
+
+---
+
 ## Keyboard Shortcuts
 
 | Key | Action | Scope |

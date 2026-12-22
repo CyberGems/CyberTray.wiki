@@ -13,7 +13,7 @@
 
 ![Corner hotspots section in Settings](images/wiki-hotspots-en.png)
 
-*The Corner Hotspots section of Settings (General tab): the active-corners diagram and the activation-delay slider.*
+*The Corner hotspots section of Settings (General tab): the active-corners diagram and the activation-delay slider.*
 
 ---
 

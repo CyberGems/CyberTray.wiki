@@ -13,7 +13,7 @@ Las **esquinas activas** te permiten abrir CyberTray con solo dejar el cursor en
 
 ![Sección de hotspots de esquina en Ajustes](images/wiki-hotspots-es.png)
 
-*La sección HOTSPOTS DE ESQUINA de Ajustes (pestaña GENERAL): el diagrama de esquinas activas y el control de retardo de activación.*
+*La sección Hotspots de esquina de Ajustes (pestaña General): el diagrama de esquinas activas y el control de retardo de activación.*
 
 ---
 

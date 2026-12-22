@@ -2,21 +2,26 @@
 
 # Apariencia
 
-CyberTray ofrece una personalización visual muy amplia para adaptarse a la estética de tu escritorio. El color de acento y la superficie se eligen por separado, así que cualquiera de los cinco acentos funciona sobre cualquier superficie.
+CyberTray ofrece una personalización visual muy amplia para adaptarse a la estética de tu escritorio. El tema de la interfaz y el tinte de acento comparten una tarjeta, así que cualquiera de los diez tintes funciona sobre cualquier superficie.
 
 ---
 
 ## Colores de acento
 
-Elige entre 5 acentos predefinidos:
+Elige entre 10 muestras de acento solo de color. Pasa el cursor o enfoca una muestra para ver su nombre:
 
 | Acento | Color |
 |---|---|
-| **Netrunner Cyan** | Cian (#00F0FF) |
-| **Synthetic Purple** | Morado (#A855F7) |
-| **Sandevistan Amber** | Ámbar (#F59E0B) |
-| **Arasaka Crimson** | Carmesí (#EF4444) |
-| **Maelstrom Emerald** | Esmeralda (#10B981) |
+| **Cian** | Cian |
+| **Azul** | Azul |
+| **Violeta** | Violeta |
+| **Fucsia** | Fucsia |
+| **Rosa** | Rosa |
+| **Rojo** | Rojo |
+| **Coral** | Coral |
+| **Ámbar** | Ámbar |
+| **Verde** | Verde |
+| **Plata** | Plata |
 
 ---
 

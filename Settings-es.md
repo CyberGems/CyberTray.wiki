@@ -30,8 +30,8 @@ Abre el panel de **Ajustes** desde el menú del estante, o haz clic derecho en e
 | Opción | Descripción |
 |---|---|
 | **Diseño de accesos** | **Tamaño de iconos** (60 px por defecto), **Modo de vista** (Cuadrícula o Lista) y **Orden** (Alfabético A–Z, Más Usados o Agregados Recientes) |
-| **Color de acento** | Cinco presets: Cian (predeterminado), Púrpura, Ámbar, Carmesí y Esmeralda |
-| **Superficie** | **Predeterminada**, **Gris** o **Claro**; marca el tono de toda la interfaz y mantiene el acento elegido |
+| **Tema de la interfaz** | Tarjetas de tema **CyberTray** (predeterminado), **Gris** o **Claro** con vistas previas en miniatura pintadas con el tinte activo; al cambiar se mantiene el acento elegido |
+| **Color de acento del tema** | Muestras solo de color con tooltip: Cian (predeterminado), Azul, Violeta, Fucsia, Rosa, Rojo, Coral, Ámbar, Verde o Plata; funciona en todos los temas |
 | **Fondo** | **Degradado** (cuatro presets) o **Imagen** (cuatro presets originales o tu propio archivo) |
 | **Opacidad de fondo** | 85 % por defecto |
 | **Desenfoque de fondo** | 20 por defecto |

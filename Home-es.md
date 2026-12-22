@@ -24,7 +24,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberTray.
 | **Esquinas activas** | Se activan al dejar el cursor en cualquier esquina de la pantalla |
 | **Telemetría** | Monitorización en tiempo real de RAM, CPU, disco y VRAM |
 | **Matriz de procesos** | Ver y finalizar los procesos en ejecución |
-| **Apariencia** | 3 superficies, 5 colores de acento, fondos personalizados y disposición en cuadrícula o lista |
+| **Apariencia** | 3 temas de superficie con vistas previas en miniatura, 10 tintes de acento, fondos personalizados y disposición en cuadrícula o lista |
 | **Sonidos** | Sonidos de apertura, audio personalizado y respuesta al navegar por carpetas |
 
 ### Política de privacidad

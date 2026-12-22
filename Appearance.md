@@ -2,21 +2,26 @@
 
 # Appearance
 
-CyberTray offers extensive visual customization to match your desktop aesthetic. An accent color and a surface are chosen independently, so any of the five accents works on any surface.
+CyberTray offers extensive visual customization to match your desktop aesthetic. The interface theme and the accent tint share one card, so any of the ten tints works on any surface.
 
 ---
 
 ## Accent colors
 
-Choose from 5 preset accents:
+Choose from 10 colour-only accent swatches. Hover or focus a swatch to see its name:
 
 | Accent | Color |
 |---|---|
-| **Netrunner Cyan** | Cyan (#00F0FF) |
-| **Synthetic Purple** | Purple (#A855F7) |
-| **Sandevistan Amber** | Amber (#F59E0B) |
-| **Arasaka Crimson** | Crimson (#EF4444) |
-| **Maelstrom Emerald** | Emerald (#10B981) |
+| **Cyan** | Cyan |
+| **Blue** | Blue |
+| **Violet** | Violet |
+| **Pink** | Pink |
+| **Rose** | Rose |
+| **Red** | Red |
+| **Coral** | Coral |
+| **Amber** | Amber |
+| **Green** | Green |
+| **Silver** | Silver |
 
 ---
 

@@ -24,7 +24,7 @@ Here you can learn about the functions and detailed usage of CyberTray.
 | **Hotspots** | Trigger by dwelling cursor in any screen corner |
 | **Telemetry** | Real-time RAM, CPU, disk, and VRAM monitoring |
 | **Process Matrix** | View and kill running processes |
-| **Appearance** | 3 surfaces, 5 accent colors, custom backgrounds, grid or list layout |
+| **Appearance** | 3 surface themes with mini-window previews, 10 accent tints, custom backgrounds, grid or list layout |
 | **Sounds** | Launch sounds, custom audio, folder navigation feedback |
 
 ### Privacy policy

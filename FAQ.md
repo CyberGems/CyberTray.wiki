@@ -41,7 +41,7 @@ Yes. Choose which display CyberTray appears on, or use "Follow cursor" mode to s
 
 ### How do I change the theme?
 
-Go to **Settings → Appearance** and choose one of the six accent colors. You can also customize the background, blur level, and opacity.
+Go to **Settings → Appearance** and choose one of the ten accent tints. You can also customize the surface theme, background, blur level, and opacity.
 
 ---
 

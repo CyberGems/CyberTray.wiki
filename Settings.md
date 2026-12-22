@@ -30,8 +30,8 @@ Open the **Settings** panel from the shelf menu, or right-click the tray icon an
 | Option | Description |
 |---|---|
 | **Shortcut layout** | **Icon size** (60 px by default), **View mode** (Grid or List) and **Sort order** (Alphabetical A–Z, Most Used or Recently Added) |
-| **Accent color** | Five presets: Cyan (default), Purple, Amber, Crimson and Emerald |
-| **Surface** | **Default**, **Gray** or **Light**; sets the tone of the whole interface and keeps the accent you picked |
+| **Interface Theme** | **CyberTray** (default), **Gray** or **Light** theme cards with mini-window previews painted with the active tint; changes keep the accent you picked |
+| **Theme accent color** | Cyan (default), Blue, Violet, Pink, Rose, Red, Coral, Amber, Green or Silver colour-only swatches with tooltips; works on every theme |
 | **Background** | **Gradient** (four presets) or **Image** (four original presets or your own file) |
 | **Background opacity** | 85% by default |
 | **Background blur** | 20 by default |

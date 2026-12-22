@@ -33,6 +33,8 @@ La superficie marca el tono de toda la interfaz, y al cambiarla se mantiene el a
 - **Gris** — Tonos grises sobrios en toda la interfaz, salvo la marca
 - **Claro** — Blancos cálidos, nunca blanco puro
 
+![Ajustes de apariencia en la superficie clara con la tarjeta unificada de Tema de la interfaz y sus diez muestras de acento](images/wiki-appearance-light-es.png)
+
 ---
 
 ## Fondo
@@ -47,8 +49,6 @@ La superficie marca el tono de toda la interfaz, y al cambiarla se mantiene el a
 - **Opacidad** — Control de la transparencia del fondo
 
 Los preajustes siguen la superficie que elijas: en Claro, CyberTray carga el arte claro y suaviza la imagen personalizada con un filtro más pálido.
-
-![Ajustes de apariencia en la superficie clara con los cuatro fondos integrados](images/wiki-appearance-light-es.png)
 
 ---
 

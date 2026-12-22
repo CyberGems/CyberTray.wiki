@@ -33,6 +33,8 @@ The surface sets the tone of the whole interface, and changing it keeps the acce
 - **Gray** — Sober gray tones across the interface, except branding
 - **Light** — Warm off-whites, never pure white
 
+![Appearance settings on the Light surface with the unified Interface Theme card and its ten accent swatches](images/wiki-appearance-light-en.png)
+
 ---
 
 ## Background
@@ -47,8 +49,6 @@ The surface sets the tone of the whole interface, and changing it keeps the acce
 - **Opacity** — Background transparency control
 
 The presets follow the surface you chose: on Light, CyberTray loads the Light artwork and softens a custom image with a paler filter.
-
-![Appearance settings on the Light surface with the four built-in backgrounds](images/wiki-appearance-light-en.png)
 
 ---
 

@@ -21,7 +21,7 @@ Abre el panel de **Ajustes** desde el menú del estante, o haz clic derecho en e
 | **Vigilar elementos nuevos** | Desactivado por defecto. Pregunta si añadir lo que aparezca en el escritorio, el menú Inicio o Microsoft Store; esas tres fuentes están activas cuando el vigilante se enciende, y **Duración del aviso** es de 10 segundos por defecto |
 | **Sonido al abrir** | Activado por defecto. Elige un archivo MP3 o WAV, previsualízalo o restaura el predeterminado |
 | **Hotspots de esquina** | Desactivados hasta que elijas esquinas. **Esquinas activas** selecciona dónde aparece el estante, y **Retraso de activación** es de 300 ms por defecto |
-| **Volver a abrir el asistente de primer inicio** | Abre de nuevo el recorrido de bienvenida |
+| **Configuración rápida** | Vuelve a abrir la configuración rápida |
 
 ---
 

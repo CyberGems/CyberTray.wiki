@@ -37,7 +37,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 
 1. Descarga la [última versión](https://github.com/CyberGems/CyberTray/releases/latest)
 2. Ejecuta el instalador
-3. Sigue el asistente de primer inicio: idioma, accesos directos a importar y atajo global (`Alt+Shift+T` por defecto)
+3. Sigue la configuración rápida: idioma, accesos directos a importar y atajo global (`Alt+Shift+T` por defecto)
 4. Usa el icono de la bandeja del sistema o el atajo global para abrir el estante
 5. Arrastra y suelta archivos `.exe` o `.lnk` para añadir más accesos
 

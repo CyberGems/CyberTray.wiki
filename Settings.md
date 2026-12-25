@@ -21,7 +21,7 @@ Open the **Settings** panel from the shelf menu, or right-click the tray icon an
 | **Watch for new items** | Off by default. Asks whether to add anything new found on the Desktop, the Start menu or the Microsoft Store; those three sources are on when the watcher is enabled, and **Prompt duration** is 10 seconds by default |
 | **Open sound** | On by default. Choose an MP3 or WAV file, preview it, or restore the default |
 | **Corner hotspots** | Off until you pick corners. **Active corners** selects where the shelf appears, and **Activation delay** defaults to 300 ms |
-| **Replay the first-run assistant** | Opens the onboarding tour again |
+| **Quick setup** | Reopens the quick setup |
 
 ---
 

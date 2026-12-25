@@ -37,7 +37,7 @@ The full per-app statement, including the list of automatic connections and how 
 
 1. Download the [latest release](https://github.com/CyberGems/CyberTray/releases/latest)
 2. Run the installer
-3. Follow the first-run assistant: language, shortcuts to import, and the global hotkey (`Alt+Shift+T` by default)
+3. Follow the quick setup: language, shortcuts to import, and the global hotkey (`Alt+Shift+T` by default)
 4. Use the system tray icon or the global hotkey to open the shelf
 5. Drag and drop `.exe` or `.lnk` files to add more shortcuts
 

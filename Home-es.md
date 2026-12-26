@@ -12,6 +12,10 @@ Aquí puedes consultar las funciones y el uso detallado de CyberTray.
 
 
 > ¿Eres nuevo? Empieza con [¿Cómo se usa CyberTray?](How-Do-You-Use-es) para ver ejemplos sencillos del día a día.
+
+![Estante de accesos de CyberTray con categorías de colores, barra de búsqueda y barra de estado del sistema](images/main-es.png)
+
+*Estante de accesos organizado por categorías de color con búsqueda y estado del sistema.*
 ---
 
 ## Funciones de un vistazo

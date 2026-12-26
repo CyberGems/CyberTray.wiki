@@ -12,6 +12,10 @@ Here you can learn about the functions and detailed usage of CyberTray.
 
 
 > New here? Start with [How do you use CyberTray?](How-Do-You-Use) for simple everyday examples.
+
+![CyberTray launcher shelf with color-coded shortcut categories, search bar and system status bar](images/main-en.png)
+
+*Shortcut shelf organized by color-coded categories with search and system status.*
 ---
 
 ## Key Features at a Glance

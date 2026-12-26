@@ -36,15 +36,24 @@ The icon tooltip follows the suite format: it shows `CyberTray · Alt+Shift+T` w
 
 ## Help
 
+The Help submenu lists the standard suite rows in this fixed order:
+
 | Item | Action |
 |---|---|
-| **Documentation & Wiki** | Opens the CyberTray wiki. |
-| **Frequently Asked Questions** | Opens the wiki FAQ. |
-| **Changelog** | Opens the release list. |
-| **Official Website** | Opens cybergems.org. |
+| **Keyboard shortcuts** | Opens the keyboard shortcuts sheet. |
+| **Online documentation** | Opens the CyberTray wiki. |
+| **FAQ** | Opens the wiki FAQ. |
+| **Changelog** | Opens the changelog in the repository. |
+| **Report an issue** | Opens the repository issue tracker. |
+| **Copy diagnostic info** | Copies the diagnostic block (app version, Electron, Chrome, Node, OS, portable flag, locale and config path) to the clipboard. |
+| **Star on GitHub** | Stars the CyberTray repository on GitHub. |
+| **Official website** | Opens cybergems.org. |
 | **Donate** | Opens the donation section of the repository. |
+| **Keep visible in tray...** | Shows the tip that keeps CyberTray visible in the Windows tray. |
+| **Check for updates...** | Opens the About panel and looks for a new release. |
 | **About CyberTray...** | Opens the About panel. |
-| **Check for updates...** | Looks for a new release on demand. |
+
+The Help submenu inside the shelf's More menu uses the same order and labels and opens as a side flyout. There, `Donate` is the first row of the More menu itself and is not repeated inside Help.
 
 `Exit` closes CyberTray and removes the icon from the tray.
 

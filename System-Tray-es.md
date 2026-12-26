@@ -36,15 +36,24 @@ La información emergente del icono sigue el formato del suite: muestra `CyberTr
 
 ## Ayuda
 
+El submenú Ayuda muestra las filas estándar del suite en este orden fijo:
+
 | Elemento | Acción |
 |---|---|
-| **Documentación y Wiki** | Abre el wiki de CyberTray. |
+| **Atajos de teclado** | Abre la hoja de atajos de teclado. |
+| **Documentación online** | Abre el wiki de CyberTray. |
 | **Preguntas frecuentes** | Abre las FAQ del wiki. |
-| **Registro de cambios** | Abre la lista de versiones. |
+| **Registro de cambios** | Abre el registro de cambios del repositorio. |
+| **Reportar un problema** | Abre el gestor de problemas del repositorio. |
+| **Copiar info de diagnóstico** | Copia al portapapeles el bloque de diagnóstico (versión de la app, Electron, Chrome, Node, sistema operativo, indicador de portátil, idioma y ruta de configuración). |
+| **Dar una estrella en GitHub** | Da una estrella al repositorio de CyberTray en GitHub. |
 | **Sitio web oficial** | Abre cybergems.org. |
 | **Donar** | Abre la sección de donaciones del repositorio. |
+| **Mantener visible en la bandeja...** | Muestra el consejo para mantener CyberTray visible en la bandeja de Windows. |
+| **Buscar actualizaciones...** | Abre el panel Acerca de y busca una versión nueva. |
 | **Acerca de CyberTray...** | Abre el panel Acerca de. |
-| **Buscar actualizaciones...** | Busca una versión nueva a petición. |
+
+El submenú Ayuda del menú Más del estante usa el mismo orden y las mismas etiquetas y se abre como panel lateral. Ahí `Donar` es la primera fila del propio menú Más y no se repite dentro de Ayuda.
 
 `Salir` cierra CyberTray y retira el icono de la bandeja.
 
